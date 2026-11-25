@@ -1,4 +1,4 @@
-# Python bytecode and caches
+# Python
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -22,13 +22,6 @@ Thumbs.db
 # Logs and temporary files
 *.log
 *.tmp
-*.bak
 
-# Generated datasets: keep tracked placeholders, not bulky generated exports
-dataset/raw/*
-!dataset/raw/.gitkeep
-dataset/processed/*
-!dataset/processed/.gitkeep
-
-# Temporary result exports
+# Temporary results
 results/temp/
