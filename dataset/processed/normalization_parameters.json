@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "method": "z_score",
+  "formula": "(x - mean) / std",
+  "std_ddof": 0,
+  "training_episodes": [
+    1,
+    2,
+    3
+  ],
+  "training_rows": 8998,
+  "feature_names": [
+    "acc_x",
+    "acc_y",
+    "gyro_z",
+    "interval_torque"
+  ],
+  "statistics": {
+    "acc_x": {
+      "mean": 0.009894457872860635,
+      "std": 1.6804515963206808,
+      "unit": "m/s^2"
+    },
+    "acc_y": {
+      "mean": 9.684710983967548,
+      "std": 0.06676540280920043,
+      "unit": "m/s^2"
+    },
+    "gyro_z": {
+      "mean": 7.480771838186412e-05,
+      "std": 0.31089322018903703,
+      "unit": "rad/s"
+    },
+    "interval_torque": {
+      "mean": -0.0027208192053789727,
+      "std": 0.462483996443287,
+      "unit": "N m"
+    }
+  },
+  "dropped_constant_features": {
+    "acc_z": {
+      "training_value": 0.0,
+      "training_range": 0.0
+    },
+    "gyro_x": {
+      "training_value": 0.0,
+      "training_range": 0.0
+    },
+    "gyro_y": {
+      "training_value": 0.0,
+      "training_range": 0.0
+    }
+  },
+  "constant_range_tolerance": 1e-12,
+  "target_names": [
+    "true_theta",
+    "true_omega"
+  ],
+  "target_units": [
+    "rad",
+    "rad/s"
+  ],
+  "targets_normalized": false,
+  "source_sha256": "e77738c267a96ce251cd557367d55c34b2d0ef49259a644912dcf300c6fe00e2"
+}

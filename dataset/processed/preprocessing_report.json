@@ -1,0 +1,1194 @@
+{
+  "rows": 14997,
+  "validation": {
+    "all_values_finite": true,
+    "timestamps_strictly_increasing_per_episode": true,
+    "uniform_sampling_per_episode": true,
+    "contiguous_episode_blocks": true
+  },
+  "signal_ranges": {
+    "acc_x": {
+      "min": -9.34564164,
+      "max": 7.21383807,
+      "mean": -0.009553405644462238,
+      "std": 1.6783344676645249
+    },
+    "acc_y": {
+      "min": 9.46230844,
+      "max": 9.81471027,
+      "mean": 9.68431060398613,
+      "std": 0.06623317856517283
+    },
+    "acc_z": {
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "gyro_x": {
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "gyro_y": {
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "gyro_z": {
+      "min": -0.68740131,
+      "max": 0.77592868,
+      "mean": -0.002489186202573849,
+      "std": 0.3106030415956564
+    },
+    "interval_torque": {
+      "min": -1.98884432,
+      "max": 2.57637557,
+      "mean": 0.00256062201640328,
+      "std": 0.4619025229264588
+    },
+    "torque": {
+      "min": -1.98884432,
+      "max": 2.57637557,
+      "mean": 0.0026277388684403575,
+      "std": 0.4619224374112463
+    },
+    "true_theta": {
+      "min": -0.21301645,
+      "max": 0.21406929,
+      "mean": -0.0008833021090884851,
+      "std": 0.12183644449550725
+    },
+    "true_omega": {
+      "min": -0.68740131,
+      "max": 0.77592868,
+      "mean": -0.002489186202573849,
+      "std": 0.3106030415956564
+    }
+  },
+  "constant_channel_ranges_by_episode": {
+    "acc_z": {
+      "1": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "2": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "3": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "4": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "5": {
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    "gyro_x": {
+      "1": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "2": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "3": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "4": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "5": {
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    "gyro_y": {
+      "1": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "2": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "3": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "4": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "5": {
+        "min": 0.0,
+        "max": 0.0
+      }
+    }
+  },
+  "outlier_method": "Training episodes only, Tukey outer fences Q1 - 3*IQR and Q3 + 3*IQR; flag only",
+  "outlier_fences": {
+    "acc_x": {
+      "lower": -8.9752913075,
+      "upper": 9.04383872
+    },
+    "acc_y": {
+      "lower": 9.257849334999994,
+      "upper": 10.105393917500006
+    },
+    "acc_z": {
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "gyro_x": {
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "gyro_y": {
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "gyro_z": {
+      "lower": -1.64026362,
+      "upper": 1.6329581325
+    },
+    "interval_torque": {
+      "lower": -2.4998166700000004,
+      "upper": 2.4786714775000003
+    },
+    "torque": {
+      "lower": -2.5005440500000002,
+      "upper": 2.4796413175000005
+    }
+  },
+  "torque_command_limit_exceedances": 0,
+  "gyro_z_vs_true_omega": {
+    "exact_match": true,
+    "rmse_rad_s": 0.0
+  },
+  "episodes": {
+    "1": {
+      "rows": 2999,
+      "first_timestamp": 0.01,
+      "last_timestamp": 29.99,
+      "initial_theta_rad": -0.14948656,
+      "min_dt": 0.00999999999999801,
+      "max_dt": 0.010000000000001563,
+      "initial_transient_rows": 100,
+      "initial_transient_signals": {
+        "acc_x": {
+          "min": -9.34564164,
+          "max": 2.54205644,
+          "mean": 0.7436732512999998,
+          "std": 2.4178486060047186
+        },
+        "acc_y": {
+          "min": 9.46230844,
+          "max": 9.73877744,
+          "mean": 9.6369624101,
+          "std": 0.08640720948748647
+        },
+        "acc_z": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_x": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_y": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_z": {
+          "min": -0.23511259,
+          "max": 0.77592868,
+          "mean": 0.24158977499999998,
+          "std": 0.36929504393579426
+        },
+        "interval_torque": {
+          "min": -0.69567786,
+          "max": 2.57637557,
+          "mean": -0.19824421579999998,
+          "std": 0.6688339661117648
+        },
+        "torque": {
+          "min": -0.69567786,
+          "max": 2.57637557,
+          "mean": -0.2003076866,
+          "std": 0.6685374074695835
+        },
+        "true_theta": {
+          "min": -0.14948656,
+          "max": 0.15364034,
+          "mean": 0.06592130389999999,
+          "std": 0.09601459068900706
+        },
+        "true_omega": {
+          "min": -0.23511259,
+          "max": 0.77592868,
+          "mean": 0.24158977499999998,
+          "std": 0.36929504393579426
+        }
+      },
+      "later_signals": {
+        "acc_x": {
+          "min": -3.16992081,
+          "max": 3.18108745,
+          "mean": 0.007687491393583981,
+          "std": 1.6596337511505954
+        },
+        "acc_y": {
+          "min": 9.57759098,
+          "max": 9.80086661,
+          "mean": 9.684437305394964,
+          "std": 0.06656810850609288
+        },
+        "acc_z": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_x": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_y": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_z": {
+          "min": -0.60404371,
+          "max": 0.60128222,
+          "mean": -0.0032511220351845484,
+          "std": 0.3090017161419639
+        },
+        "interval_torque": {
+          "min": -0.87579226,
+          "max": 0.87202442,
+          "mean": -0.002199177036909279,
+          "std": 0.45674407378924775
+        },
+        "torque": {
+          "min": -0.87579226,
+          "max": 0.87202442,
+          "mean": -0.002090903073473614,
+          "std": 0.45673287063478585
+        },
+        "true_theta": {
+          "min": -0.21295619,
+          "max": 0.21388141,
+          "mean": 0.0008451766609175582,
+          "std": 0.1221770644968898
+        },
+        "true_omega": {
+          "min": -0.60404371,
+          "max": 0.60128222,
+          "mean": -0.0032511220351845484,
+          "std": 0.3090017161419639
+        }
+      },
+      "outlier_flags": {
+        "acc_x": {
+          "count": 1,
+          "timestamps_first_10": [
+            0.02
+          ],
+          "largest_absolute_step": 9.33578421,
+          "largest_step_timestamp": 0.02
+        },
+        "acc_y": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.03099581999999934,
+          "largest_step_timestamp": 0.07
+        },
+        "acc_z": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.0,
+          "largest_step_timestamp": 0.02
+        },
+        "gyro_x": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.0,
+          "largest_step_timestamp": 0.02
+        },
+        "gyro_y": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.0,
+          "largest_step_timestamp": 0.02
+        },
+        "gyro_z": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.14357171000000002,
+          "largest_step_timestamp": 0.02
+        },
+        "interval_torque": {
+          "count": 1,
+          "timestamps_first_10": [
+            0.02
+          ],
+          "largest_absolute_step": 2.57637557,
+          "largest_step_timestamp": 0.02
+        },
+        "torque": {
+          "count": 1,
+          "timestamps_first_10": [
+            0.01
+          ],
+          "largest_absolute_step": 0.3235611500000002,
+          "largest_step_timestamp": 0.02
+        }
+      }
+    },
+    "2": {
+      "rows": 2999,
+      "first_timestamp": 0.01,
+      "last_timestamp": 29.99,
+      "initial_theta_rad": -0.07415504,
+      "min_dt": 0.00999999999999801,
+      "max_dt": 0.010000000000001563,
+      "initial_transient_rows": 100,
+      "initial_transient_signals": {
+        "acc_x": {
+          "min": -9.00999919,
+          "max": 2.49862501,
+          "mean": 0.6810046774,
+          "std": 2.114470255500084
+        },
+        "acc_y": {
+          "min": 9.53115247,
+          "max": 9.79477507,
+          "mean": 9.6994761066,
+          "std": 0.07187999716757835
+        },
+        "acc_z": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_x": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_y": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_z": {
+          "min": -0.3169236,
+          "max": 0.70271944,
+          "mean": 0.074934621,
+          "std": 0.36909199160033795
+        },
+        "interval_torque": {
+          "min": -0.68334557,
+          "max": 2.4852509,
+          "mean": -0.18539816320000002,
+          "std": 0.5838383359393101
+        },
+        "torque": {
+          "min": -0.68334557,
+          "max": 2.4852509,
+          "mean": -0.18437191120000002,
+          "std": 0.5842533689312595
+        },
+        "true_theta": {
+          "min": -0.07415504,
+          "max": 0.12626054,
+          "mean": 0.05879830469999999,
+          "std": 0.05721669659701366
+        },
+        "true_omega": {
+          "min": -0.3169236,
+          "max": 0.70271944,
+          "mean": 0.074934621,
+          "std": 0.36909199160033795
+        }
+      },
+      "later_signals": {
+        "acc_x": {
+          "min": -3.17005055,
+          "max": 3.18108604,
+          "mean": -0.00879675877199034,
+          "std": 1.660542905287056
+        },
+        "acc_y": {
+          "min": 9.57757426,
+          "max": 9.80087492,
+          "mean": 9.684566079141083,
+          "std": 0.06658849003821427
+        },
+        "acc_z": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_x": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_y": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_z": {
+          "min": -0.60405628,
+          "max": 0.60124604,
+          "mean": -0.0029726615902035173,
+          "std": 0.3087986815430489
+        },
+        "interval_torque": {
+          "min": -0.87576299,
+          "max": 0.87209556,
+          "mean": 0.0023421469610210334,
+          "std": 0.4569474307223694
+        },
+        "torque": {
+          "min": -0.87576299,
+          "max": 0.87209556,
+          "mean": 0.0024111560676095163,
+          "std": 0.4569776759883907
+        },
+        "true_theta": {
+          "min": -0.21297441,
+          "max": 0.21387822,
+          "mean": -0.0006391586857537073,
+          "std": 0.1221261917505516
+        },
+        "true_omega": {
+          "min": -0.60405628,
+          "max": 0.60124604,
+          "mean": -0.0029726615902035173,
+          "std": 0.3087986815430489
+        }
+      },
+      "outlier_flags": {
+        "acc_x": {
+          "count": 1,
+          "timestamps_first_10": [
+            0.02
+          ],
+          "largest_absolute_step": 9.0042496,
+          "largest_step_timestamp": 0.02
+        },
+        "acc_y": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.0366648300000012,
+          "largest_step_timestamp": 0.06
+        },
+        "acc_z": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.0,
+          "largest_step_timestamp": 0.02
+        },
+        "gyro_x": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.0,
+          "largest_step_timestamp": 0.02
+        },
+        "gyro_y": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.0,
+          "largest_step_timestamp": 0.02
+        },
+        "gyro_z": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.1508774,
+          "largest_step_timestamp": 0.02
+        },
+        "interval_torque": {
+          "count": 1,
+          "timestamps_first_10": [
+            0.02
+          ],
+          "largest_absolute_step": 2.4852509,
+          "largest_step_timestamp": 0.02
+        },
+        "torque": {
+          "count": 1,
+          "timestamps_first_10": [
+            0.01
+          ],
+          "largest_absolute_step": 0.37925809999999993,
+          "largest_step_timestamp": 0.02
+        }
+      }
+    },
+    "3": {
+      "rows": 3000,
+      "first_timestamp": 0.01,
+      "last_timestamp": 30.0,
+      "initial_theta_rad": 0.00131264,
+      "min_dt": 0.00999999999999801,
+      "max_dt": 0.010000000000001563,
+      "initial_transient_rows": 100,
+      "initial_transient_signals": {
+        "acc_x": {
+          "min": -5.64923367,
+          "max": 2.07803416,
+          "mean": 0.13241464819999998,
+          "std": 1.5364727516841457
+        },
+        "acc_y": {
+          "min": 9.70922461,
+          "max": 9.81471027,
+          "mean": 9.7525021715,
+          "std": 0.02145020818285974
+        },
+        "acc_z": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_x": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_y": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_z": {
+          "min": -0.36957973,
+          "max": 0.40536193,
+          "mean": -0.0962287326,
+          "std": 0.2564975867550218
+        },
+        "interval_torque": {
+          "min": -0.56971691,
+          "max": 1.55899419,
+          "mean": -0.0390217004,
+          "std": 0.4224223098468559
+        },
+        "torque": {
+          "min": -0.56971691,
+          "max": 1.55899419,
+          "mean": -0.03531756379999999,
+          "std": 0.4243678044348315
+        },
+        "true_theta": {
+          "min": -0.09473537,
+          "max": 0.07887937,
+          "mean": 0.008616245899999996,
+          "std": 0.057142314395884686
+        },
+        "true_omega": {
+          "min": -0.36957973,
+          "max": 0.40536193,
+          "mean": -0.0962287326,
+          "std": 0.2564975867550218
+        }
+      },
+      "later_signals": {
+        "acc_x": {
+          "min": -3.17018957,
+          "max": 3.18106862,
+          "mean": -0.02188384814482757,
+          "std": 1.6670052460893305
+        },
+        "acc_y": {
+          "min": 9.57756354,
+          "max": 9.80088273,
+          "mean": 9.683929156258621,
+          "std": 0.06535927550698817
+        },
+        "acc_z": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_x": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_y": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_z": {
+          "min": -0.60406545,
+          "max": 0.60306635,
+          "mean": -0.0011426544000000037,
+          "std": 0.30807116305749355
+        },
+        "interval_torque": {
+          "min": -0.8757293,
+          "max": 0.87215499,
+          "mean": 0.005989657558620676,
+          "std": 0.4587292569624466
+        },
+        "torque": {
+          "min": -0.8757293,
+          "max": 0.87215499,
+          "mean": 0.005981445451724133,
+          "std": 0.45872294614547166
+        },
+        "true_theta": {
+          "min": -0.21298773,
+          "max": 0.21387432,
+          "mean": -0.0019179278172413799,
+          "std": 0.12285799348753561
+        },
+        "true_omega": {
+          "min": -0.60406545,
+          "max": 0.60306635,
+          "mean": -0.0011426544000000037,
+          "std": 0.30807116305749355
+        }
+      },
+      "outlier_flags": {
+        "acc_x": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 5.64749108,
+          "largest_step_timestamp": 0.02
+        },
+        "acc_y": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.017651960000000244,
+          "largest_step_timestamp": 0.06
+        },
+        "acc_z": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.0,
+          "largest_step_timestamp": 0.02
+        },
+        "gyro_x": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.0,
+          "largest_step_timestamp": 0.02
+        },
+        "gyro_y": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.0,
+          "largest_step_timestamp": 0.02
+        },
+        "gyro_z": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.10315089999999999,
+          "largest_step_timestamp": 0.02
+        },
+        "interval_torque": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 1.55899419,
+          "largest_step_timestamp": 0.02
+        },
+        "torque": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.29589219,
+          "largest_step_timestamp": 0.02
+        }
+      }
+    },
+    "4": {
+      "rows": 2999,
+      "first_timestamp": 0.01,
+      "last_timestamp": 29.99,
+      "initial_theta_rad": 0.07664632,
+      "min_dt": 0.00999999999999801,
+      "max_dt": 0.010000000000001563,
+      "initial_transient_rows": 100,
+      "initial_transient_signals": {
+        "acc_x": {
+          "min": -2.09074387,
+          "max": 1.70577431,
+          "mean": -0.4813577125,
+          "std": 1.418000642333328
+        },
+        "acc_y": {
+          "min": 9.68517248,
+          "max": 9.78137654,
+          "mean": 9.7193372618,
+          "std": 0.034777829244998115
+        },
+        "acc_z": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_x": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_y": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_z": {
+          "min": -0.45202801,
+          "max": 0.06181237,
+          "mean": -0.2226084784,
+          "std": 0.17211724933803654
+        },
+        "interval_torque": {
+          "min": -0.47318139,
+          "max": 0.57243813,
+          "mean": 0.1264497478,
+          "std": 0.39091816951114816
+        },
+        "torque": {
+          "min": -0.47318139,
+          "max": 0.57243813,
+          "mean": 0.1310766816,
+          "std": 0.3921304746539356
+        },
+        "true_theta": {
+          "min": -0.14938665,
+          "max": 0.0774228,
+          "mean": -0.04556114590000001,
+          "std": 0.08692403185879141
+        },
+        "true_omega": {
+          "min": -0.45202801,
+          "max": 0.06181237,
+          "mean": -0.2226084784,
+          "std": 0.17211724933803654
+        }
+      },
+      "later_signals": {
+        "acc_x": {
+          "min": -3.17050705,
+          "max": 3.18103518,
+          "mean": -0.023981873911693704,
+          "std": 1.6684596213930705
+        },
+        "acc_y": {
+          "min": 9.57755132,
+          "max": 9.80089004,
+          "mean": 9.683527934480855,
+          "std": 0.06507635213807318
+        },
+        "acc_z": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_x": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_y": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_z": {
+          "min": -0.60407122,
+          "max": 0.60119644,
+          "mean": 0.0011892887236978273,
+          "std": 0.3081668640234233
+        },
+        "interval_torque": {
+          "min": -0.8756912,
+          "max": 0.87221368,
+          "mean": 0.006627198075198336,
+          "std": 0.4591775929528517
+        },
+        "torque": {
+          "min": -0.8756912,
+          "max": 0.87221368,
+          "mean": 0.006550472756122799,
+          "std": 0.4591199604635733
+        },
+        "true_theta": {
+          "min": -0.21300245,
+          "max": 0.21386971,
+          "mean": -0.0022267133321835107,
+          "std": 0.123163270193264
+        },
+        "true_omega": {
+          "min": -0.60407122,
+          "max": 0.60119644,
+          "mean": 0.0011892887236978273,
+          "std": 0.3081668640234233
+        }
+      },
+      "outlier_flags": {
+        "acc_x": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.31906558999999995,
+          "largest_step_timestamp": 0.02
+        },
+        "acc_y": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.00527647999999914,
+          "largest_step_timestamp": 10.82
+        },
+        "acc_z": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.0,
+          "largest_step_timestamp": 0.02
+        },
+        "gyro_x": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.0,
+          "largest_step_timestamp": 0.02
+        },
+        "gyro_y": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.0,
+          "largest_step_timestamp": 0.02
+        },
+        "gyro_z": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.02000206,
+          "largest_step_timestamp": 11.3
+        },
+        "interval_torque": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.08770898,
+          "largest_step_timestamp": 0.02
+        },
+        "torque": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.07522548999999999,
+          "largest_step_timestamp": 0.02
+        }
+      }
+    },
+    "5": {
+      "rows": 3000,
+      "first_timestamp": 0.01,
+      "last_timestamp": 30.0,
+      "initial_theta_rad": 0.15211164,
+      "min_dt": 0.00999999999999801,
+      "max_dt": 0.010000000000001563,
+      "initial_transient_rows": 100,
+      "initial_transient_signals": {
+        "acc_x": {
+          "min": -2.47216622,
+          "max": 7.21383807,
+          "mean": -0.7124219764000002,
+          "std": 2.183654558839664
+        },
+        "acc_y": {
+          "min": 9.53900925,
+          "max": 9.71342943,
+          "mean": 9.6410884242,
+          "std": 0.056730792447794616
+        },
+        "acc_z": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_x": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_y": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_z": {
+          "min": -0.68740131,
+          "max": 0.19024652,
+          "mean": -0.27670662,
+          "std": 0.3136957139670318
+        },
+        "interval_torque": {
+          "min": -1.98884432,
+          "max": 0.67694268,
+          "mean": 0.1886808943,
+          "std": 0.6042636810666537
+        },
+        "torque": {
+          "min": -1.98884432,
+          "max": 0.67694268,
+          "mean": 0.19199667560000003,
+          "std": 0.6041289541576051
+        },
+        "true_theta": {
+          "min": -0.16032445,
+          "max": 0.15211164,
+          "mean": -0.0627024882,
+          "std": 0.10480719398604835
+        },
+        "true_omega": {
+          "min": -0.68740131,
+          "max": 0.19024652,
+          "mean": -0.27670662,
+          "std": 0.3136957139670318
+        }
+      },
+      "later_signals": {
+        "acc_x": {
+          "min": -3.17080852,
+          "max": 3.18220839,
+          "mean": -0.01496597759655172,
+          "std": 1.6619747000418574
+        },
+        "acc_y": {
+          "min": 9.57754012,
+          "max": 9.80089685,
+          "mean": 9.684133325372414,
+          "std": 0.06603819755670066
+        },
+        "acc_z": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_x": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_y": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "gyro_z": {
+          "min": -0.60407358,
+          "max": 0.60116654,
+          "mean": 0.0029242470689655174,
+          "std": 0.30876082044940256
+        },
+        "interval_torque": {
+          "min": -0.87599781,
+          "max": 0.87226796,
+          "mean": 0.0041925062620689684,
+          "std": 0.4574050248156175
+        },
+        "torque": {
+          "min": -0.87599781,
+          "max": 0.87226796,
+          "mean": 0.004081432582758624,
+          "std": 0.4573646191914419
+        },
+        "true_theta": {
+          "min": -0.21301645,
+          "max": 0.21406929,
+          "mean": -0.0014945231931034475,
+          "std": 0.12249630877262506
+        },
+        "true_omega": {
+          "min": -0.60407358,
+          "max": 0.60116654,
+          "mean": 0.0029242470689655174,
+          "std": 0.30876082044940256
+        }
+      },
+      "outlier_flags": {
+        "acc_x": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 7.20742932,
+          "largest_step_timestamp": 0.02
+        },
+        "acc_y": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.01742652999999983,
+          "largest_step_timestamp": 0.07
+        },
+        "acc_z": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.0,
+          "largest_step_timestamp": 0.02
+        },
+        "gyro_x": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.0,
+          "largest_step_timestamp": 0.02
+        },
+        "gyro_y": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.0,
+          "largest_step_timestamp": 0.02
+        },
+        "gyro_z": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.10432343,
+          "largest_step_timestamp": 0.02
+        },
+        "interval_torque": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 1.98884432,
+          "largest_step_timestamp": 0.02
+        },
+        "torque": {
+          "count": 0,
+          "timestamps_first_10": [],
+          "largest_absolute_step": 0.21458336,
+          "largest_step_timestamp": 0.02
+        }
+      }
+    }
+  },
+  "schema_version": 1,
+  "generated_at_utc": "2026-11-26T11:00:14.428269+00:00",
+  "source_file": "/Users/naisha/Desktop/Plaksha/Sem 5/DL/Inverted-pendulum-DL/dataset/raw/pendulum_dataset_5episodes_gt.csv",
+  "source_sha256": "e77738c267a96ce251cd557367d55c34b2d0ef49259a644912dcf300c6fe00e2",
+  "script_sha256": "341ab664ec4ff21465952e6d28b5209ad17998b314b913f94375d2c8eb08ec61",
+  "git_commit": "27d28d6655014b58fef92a79ad08c4a3bf67f3b0",
+  "software": {
+    "python": "3.12.4",
+    "numpy": "2.3.5",
+    "pandas": "3.0.2"
+  },
+  "configuration": {
+    "dt_seconds": 0.01,
+    "window_length": 50,
+    "stride": 1,
+    "target_alignment": "final sample of each input window",
+    "initial_transient_seconds": 1.0,
+    "initial_interval_torque_Nm": 0.0,
+    "torque_alignment": "interval_torque[k] = torque[k-1] within each episode",
+    "rows_removed": 0,
+    "clipping": false,
+    "imputation": false,
+    "resampling": false,
+    "shuffle": false
+  },
+  "splits": {
+    "train": {
+      "episodes": [
+        1,
+        2,
+        3
+      ],
+      "rows": 8998,
+      "windows": 8851,
+      "X_shape": [
+        8851,
+        50,
+        4
+      ],
+      "y_shape": [
+        8851,
+        2
+      ]
+    },
+    "validation": {
+      "episodes": [
+        4
+      ],
+      "rows": 2999,
+      "windows": 2950,
+      "X_shape": [
+        2950,
+        50,
+        4
+      ],
+      "y_shape": [
+        2950,
+        2
+      ]
+    },
+    "test": {
+      "episodes": [
+        5
+      ],
+      "rows": 3000,
+      "windows": 2951,
+      "X_shape": [
+        2951,
+        50,
+        4
+      ],
+      "y_shape": [
+        2951,
+        2
+      ]
+    }
+  },
+  "output_sha256": {
+    "train.csv": "db1cf15862ae6b6b2a6ddc0ad35dc2e4b4038c2aa86239fccd3e8b2a40f27c91",
+    "train.npz": "534efaafda4ba9e5857443d2074e5c09cb9934dd0c859b346caba55be1e97db2",
+    "validation.csv": "1b1eae45b87da04db37ff64a6a5827bedd58213e6ae9558ffc2bf3c68009b427",
+    "validation.npz": "d1c49702920edad1a2430ee81005c77ad41067b9b88da3b3a7b1275352a4a262",
+    "test.csv": "3972359e843506c27b1d220a8de66f2a927eec4e84ad71a83fd9812e9ba4547c",
+    "test.npz": "bc2bde552dad913fb8a65297b19b7e518ef29dd152cd90904decd92bf2452dae",
+    "normalization_parameters.json": "58c13ffe8d50ff521e08af152fc2044b4f76e1920048ef1a1ae522e1baf53170"
+  }
+}
