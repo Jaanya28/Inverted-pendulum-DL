@@ -2,6 +2,17 @@
 
 A shared workspace for the team's inverted-pendulum project. This repository is intended to keep the simulation, generated datasets, analysis, results, and technical documentation version-controlled in one place.
 
+## Estimator experiments
+
+The local implementation now includes GRU training and an EKF comparison:
+
+- [GRU experiment results](documentation/gru_results.md)
+- [EKF versus GRU results](documentation/ekf_comparison.md)
+- [EKF equations and evaluation protocol](documentation/ekf_methodology.md)
+- [Reproducing the GRU experiments](documentation/gru_experiments.md)
+
+Run `python -m pytest -q` for the pipeline checks and `python compare_ekf_gru.py` to reproduce the EKF comparison against the saved GRU predictions. Results use the existing dataset; corrected-geometry and fresh-simulation validation remain pending. The scaffold guidance below predates these implementations.
+
 > **Project status:** Repository scaffold created. The exact pendulum configuration, governing equations, parameter values, controller/estimator design, and dataset schema must be recorded in the project documentation before simulation results are treated as final.
 
 ## Repository layout

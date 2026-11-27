@@ -1,0 +1,9 @@
+{
+  "best_val_mse": 0.002697377698495984,
+  "best_epoch": 35,
+  "epochs": 35,
+  "parameters": 4210,
+  "training_seconds": 6.901283791987225,
+  "train_windows": 1770,
+  "val_windows": 2795
+}

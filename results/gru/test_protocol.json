@@ -1,0 +1,124 @@
+{
+  "episodes": [
+    5
+  ],
+  "start_time": 2.05,
+  "conditions": [
+    [
+      "clean",
+      1
+    ],
+    [
+      "acc_noise",
+      1
+    ],
+    [
+      "gyro_noise",
+      1
+    ],
+    [
+      "noise",
+      1
+    ],
+    [
+      "noise",
+      3
+    ],
+    [
+      "bias",
+      1
+    ],
+    [
+      "drift",
+      1
+    ],
+    [
+      "dropout",
+      1
+    ],
+    [
+      "delay",
+      1
+    ],
+    [
+      "rate50",
+      1
+    ],
+    [
+      "rate25",
+      1
+    ],
+    [
+      "torque_noise",
+      1
+    ]
+  ],
+  "corruption_seed": 910,
+  "selected": {
+    "A": {
+      "augmentation": false,
+      "batch": 32,
+      "dropout": 0.0,
+      "epochs": 35,
+      "hidden": 32,
+      "kind": "gru",
+      "lag": 1,
+      "layers": 1,
+      "loss": "mse",
+      "lr": 0.001,
+      "patience": 7,
+      "shuffle_history": false,
+      "subset": "A",
+      "targets": [
+        "true_theta",
+        "true_omega"
+      ],
+      "threads": 2,
+      "train_episodes": [
+        1,
+        2,
+        3
+      ],
+      "train_stride": 5,
+      "val_episodes": [
+        4
+      ],
+      "weight_decay": 0.0001,
+      "window": 50
+    },
+    "B": {
+      "augmentation": false,
+      "batch": 32,
+      "dropout": 0.0,
+      "epochs": 35,
+      "hidden": 32,
+      "kind": "gru",
+      "lag": 1,
+      "layers": 1,
+      "loss": "mse",
+      "lr": 0.001,
+      "patience": 7,
+      "shuffle_history": false,
+      "subset": "B",
+      "targets": [
+        "true_theta",
+        "true_omega"
+      ],
+      "threads": 2,
+      "train_episodes": [
+        1,
+        2,
+        3
+      ],
+      "train_stride": 5,
+      "val_episodes": [
+        4
+      ],
+      "weight_decay": 0.0001,
+      "window": 50
+    },
+    "selection_rule": "Mean episode-4 standardized MSE across three seeds; no test scores used"
+  },
+  "training_seed_count": 5,
+  "note": "Synthetic robustness only. Rate experiments hold sensor values at 100 Hz inference; they are not retraining at a lower timestep."
+}

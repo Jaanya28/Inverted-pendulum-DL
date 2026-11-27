@@ -1,0 +1,31 @@
+{
+  "columns": [
+    "sin_theta",
+    "previous_torque",
+    "omega",
+    "intercept"
+  ],
+  "fitted": [
+    17.798486110965072,
+    6.597577501308569,
+    -7.792836302218134e-05,
+    1.1093565924437936e-07
+  ],
+  "ideal_uniform_cylinder": [
+    13.367123103841609,
+    4.954915430948607,
+    0.0,
+    0.0
+  ],
+  "identified_acceleration_rmse": 8.255435969058509e-05,
+  "ideal_model_acceleration_rmse": 0.2530159061155988,
+  "actual_world_axial_cylinder": [
+    17.800321662748978,
+    6.598210235473626,
+    0.0,
+    0.0
+  ],
+  "actual_world_acceleration_rmse": 0.00012135092225796251,
+  "source": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/docs/reference/cylinder.md",
+  "note": "R2025a Cylinder axis is local Z. Existing world offsets cylinder along Y without rotating it. Its pivot inertia is m*(L/2)^2 + m*radius^2/2, not the intended upright rod inertia. The fitted dynamics closely match this actual-world geometry. Existing data and world remain unchanged. A corrected-geometry scenario rotates both visual and collision cylinders about X by -pi/2."
+}

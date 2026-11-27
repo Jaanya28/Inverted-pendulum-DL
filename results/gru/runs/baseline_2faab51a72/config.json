@@ -1,0 +1,32 @@
+{
+  "kind": "lstm",
+  "subset": "A",
+  "window": 50,
+  "hidden": 32,
+  "layers": 1,
+  "dropout": 0.0,
+  "lr": 0.001,
+  "batch": 128,
+  "weight_decay": 0.0001,
+  "loss": "mse",
+  "epochs": 35,
+  "patience": 7,
+  "seed": 1,
+  "lag": 1,
+  "train_episodes": [
+    1,
+    2,
+    3
+  ],
+  "val_episodes": [
+    4
+  ],
+  "train_stride": 5,
+  "augmentation": false,
+  "shuffle_history": false,
+  "targets": [
+    "true_theta",
+    "true_omega"
+  ],
+  "threads": 2
+}

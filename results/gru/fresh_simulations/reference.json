@@ -1,0 +1,22 @@
+{
+  "initial_angle": 0.1,
+  "initial_omega": 0.0,
+  "duration": 30.0,
+  "phase": 0.4,
+  "amplitudes": [
+    1.2,
+    0.6
+  ],
+  "frequencies": [
+    0.35,
+    0.8
+  ],
+  "kp": 8.0,
+  "kd": 2.5,
+  "mass": 0.5,
+  "length": 1.1,
+  "disturbance": 0.0,
+  "name": "reference",
+  "episode_id": 101,
+  "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_101.csv"
+}

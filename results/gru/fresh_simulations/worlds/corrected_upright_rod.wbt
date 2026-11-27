@@ -1,0 +1,134 @@
+#VRML_SIM R2025a utf8
+
+WorldInfo {
+  basicTimeStep 10
+  coordinateSystem "NUE"
+}
+Viewpoint {
+  orientation 0.6202689820954977 -0.6709106821997317 -0.4063806668143865 3.753459319217524
+  position 0.5339397027103846 3.7984669430082283 5.1698466453904075
+}
+Background {
+  skyColor [
+    0.65 0.78 0.92
+  ]
+}
+DirectionalLight {
+  direction -0.5 -1 -0.5
+}
+Solid {
+  translation 0 -0.08 0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.35 0.38 0.42
+      }
+      geometry Box {
+        size 5 0.15 5
+      }
+    }
+  ]
+  name "ground"
+  boundingObject Box {
+    size 5 0.15 5
+  }
+}
+Robot {
+  children [
+    Pose {
+      translation 0 0.72 0
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.22 0.25 0.3
+          }
+          geometry Box {
+            size 0.16 1.45 0.16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 1.5 0
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.8 0.65 0.15
+          }
+          geometry Sphere {
+            radius 0.12
+          }
+        }
+      ]
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        position 0
+        axis 0 0 1
+        anchor 0 1.5 0
+      }
+      device [
+        RotationalMotor {
+          name "pendulum_motor"
+          maxVelocity 20
+        }
+        PositionSensor {
+          name "pendulum_position"
+        }
+      ]
+      endPoint DEF PENDULUM_LINK Solid {
+        translation 0 1.5 0
+        rotation 0 0 1 0
+        children [
+          Pose {
+            translation 0 0.55 0
+            rotation 1 0 0 -1.5707963267948966
+            children [
+              Shape {
+                appearance PBRAppearance {
+                  baseColor 0.12 0.35 0.85
+                  roughness 0.35
+                  metalness 0.1
+                }
+                geometry Cylinder {
+                  height 1.1
+                  radius 0.035
+                }
+              }
+            ]
+          }
+          Accelerometer {
+            translation 0 0.55 0
+            name "imu_accelerometer"
+          }
+          Gyro {
+            translation 0 0.55 0
+            name "imu_gyro"
+          }
+        ]
+        name "pendulum_link"
+        boundingObject Group {
+          children [
+            Pose {
+              translation 0 0.55 0
+            rotation 1 0 0 -1.5707963267948966
+              children [
+                Cylinder {
+                  height 1.1
+                  radius 0.035
+                }
+              ]
+            }
+          ]
+        }
+        physics Physics {
+          density -1
+          mass 0.5
+        }
+      }
+    }
+  ]
+  name "inverted_pendulum_robot"
+  controller "gru_collection"
+  supervisor TRUE
+}

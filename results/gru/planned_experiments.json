@@ -1,0 +1,1613 @@
+[
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "A",
+      "seed": 0
+    },
+    "id": "sensor_ablation_be8fc725b2"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "A",
+      "seed": 1
+    },
+    "id": "sensor_ablation_1ccd4778c1"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "A",
+      "seed": 2
+    },
+    "id": "sensor_ablation_708045a90b"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "B",
+      "seed": 0
+    },
+    "id": "sensor_ablation_f08637673f"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "B",
+      "seed": 1
+    },
+    "id": "sensor_ablation_4f8911ec7d"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "B",
+      "seed": 2
+    },
+    "id": "sensor_ablation_a87d42b045"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "C",
+      "seed": 0
+    },
+    "id": "sensor_ablation_2187db1074"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "C",
+      "seed": 1
+    },
+    "id": "sensor_ablation_ba7464b9cb"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "C",
+      "seed": 2
+    },
+    "id": "sensor_ablation_d5e02be7eb"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "D",
+      "seed": 0
+    },
+    "id": "sensor_ablation_b4b3b874bf"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "D",
+      "seed": 1
+    },
+    "id": "sensor_ablation_c48eb8aa3a"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "D",
+      "seed": 2
+    },
+    "id": "sensor_ablation_33cb232072"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "E",
+      "seed": 0
+    },
+    "id": "sensor_ablation_f5a465a235"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "E",
+      "seed": 1
+    },
+    "id": "sensor_ablation_adf81d2301"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "E",
+      "seed": 2
+    },
+    "id": "sensor_ablation_1d572af386"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "F",
+      "seed": 0
+    },
+    "id": "sensor_ablation_74a3f8dfad"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "F",
+      "seed": 1
+    },
+    "id": "sensor_ablation_21b53f6645"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "F",
+      "seed": 2
+    },
+    "id": "sensor_ablation_832702edbb"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "G",
+      "seed": 0
+    },
+    "id": "sensor_ablation_90c166e744"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "G",
+      "seed": 1
+    },
+    "id": "sensor_ablation_ee74a5fba9"
+  },
+  {
+    "family": "sensor_ablation",
+    "config": {
+      "subset": "G",
+      "seed": 2
+    },
+    "id": "sensor_ablation_f3a87db4cf"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "mean",
+      "subset": "A",
+      "window": 1,
+      "seed": 0
+    },
+    "id": "baseline_30b3fc9284"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "mean",
+      "subset": "A",
+      "window": 1,
+      "seed": 1
+    },
+    "id": "baseline_b859f12104"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "mean",
+      "subset": "A",
+      "window": 1,
+      "seed": 2
+    },
+    "id": "baseline_7f2ee9c8a0"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "ridge",
+      "subset": "A",
+      "window": 1,
+      "seed": 0
+    },
+    "id": "baseline_9bc7368e3e"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "ridge",
+      "subset": "A",
+      "window": 1,
+      "seed": 1
+    },
+    "id": "baseline_70ccb6c936"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "ridge",
+      "subset": "A",
+      "window": 1,
+      "seed": 2
+    },
+    "id": "baseline_69077dc8d3"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "mlp",
+      "subset": "A",
+      "window": 1,
+      "seed": 0
+    },
+    "id": "baseline_33afc21929"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "mlp",
+      "subset": "A",
+      "window": 1,
+      "seed": 1
+    },
+    "id": "baseline_83d03a8c0c"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "mlp",
+      "subset": "A",
+      "window": 1,
+      "seed": 2
+    },
+    "id": "baseline_356d006c68"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "window_mlp",
+      "subset": "A",
+      "window": 50,
+      "seed": 0
+    },
+    "id": "baseline_52890e1de4"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "window_mlp",
+      "subset": "A",
+      "window": 50,
+      "seed": 1
+    },
+    "id": "baseline_974d871931"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "window_mlp",
+      "subset": "A",
+      "window": 50,
+      "seed": 2
+    },
+    "id": "baseline_ea70abf8de"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "lstm",
+      "subset": "A",
+      "window": 50,
+      "seed": 0
+    },
+    "id": "baseline_aada78b966"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "lstm",
+      "subset": "A",
+      "window": 50,
+      "seed": 1
+    },
+    "id": "baseline_2faab51a72"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "lstm",
+      "subset": "A",
+      "window": 50,
+      "seed": 2
+    },
+    "id": "baseline_e60e3ac0d1"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "cnn",
+      "subset": "A",
+      "window": 50,
+      "seed": 0
+    },
+    "id": "baseline_d9af9401fa"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "cnn",
+      "subset": "A",
+      "window": 50,
+      "seed": 1
+    },
+    "id": "baseline_0c34f1fa83"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "cnn",
+      "subset": "A",
+      "window": 50,
+      "seed": 2
+    },
+    "id": "baseline_7f02171771"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "mean",
+      "subset": "B",
+      "window": 1,
+      "seed": 0
+    },
+    "id": "baseline_e239dbb0ad"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "mean",
+      "subset": "B",
+      "window": 1,
+      "seed": 1
+    },
+    "id": "baseline_c210423cbc"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "mean",
+      "subset": "B",
+      "window": 1,
+      "seed": 2
+    },
+    "id": "baseline_b5165592c1"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "ridge",
+      "subset": "B",
+      "window": 1,
+      "seed": 0
+    },
+    "id": "baseline_19e0f22c10"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "ridge",
+      "subset": "B",
+      "window": 1,
+      "seed": 1
+    },
+    "id": "baseline_fbd7a662f2"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "ridge",
+      "subset": "B",
+      "window": 1,
+      "seed": 2
+    },
+    "id": "baseline_c6ba8b1beb"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "mlp",
+      "subset": "B",
+      "window": 1,
+      "seed": 0
+    },
+    "id": "baseline_50739f3e46"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "mlp",
+      "subset": "B",
+      "window": 1,
+      "seed": 1
+    },
+    "id": "baseline_c000085719"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "mlp",
+      "subset": "B",
+      "window": 1,
+      "seed": 2
+    },
+    "id": "baseline_5dab9be26f"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "window_mlp",
+      "subset": "B",
+      "window": 50,
+      "seed": 0
+    },
+    "id": "baseline_12c51321b6"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "window_mlp",
+      "subset": "B",
+      "window": 50,
+      "seed": 1
+    },
+    "id": "baseline_1bc33006b1"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "window_mlp",
+      "subset": "B",
+      "window": 50,
+      "seed": 2
+    },
+    "id": "baseline_b8e321e97b"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "lstm",
+      "subset": "B",
+      "window": 50,
+      "seed": 0
+    },
+    "id": "baseline_ef65f8aaa9"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "lstm",
+      "subset": "B",
+      "window": 50,
+      "seed": 1
+    },
+    "id": "baseline_a9be112a6f"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "lstm",
+      "subset": "B",
+      "window": 50,
+      "seed": 2
+    },
+    "id": "baseline_c856efc285"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "cnn",
+      "subset": "B",
+      "window": 50,
+      "seed": 0
+    },
+    "id": "baseline_618e0859a9"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "cnn",
+      "subset": "B",
+      "window": 50,
+      "seed": 1
+    },
+    "id": "baseline_563f150190"
+  },
+  {
+    "family": "baseline",
+    "config": {
+      "kind": "cnn",
+      "subset": "B",
+      "window": 50,
+      "seed": 2
+    },
+    "id": "baseline_4b03aca59d"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "A",
+      "window": 1,
+      "seed": 0
+    },
+    "id": "history_9ba7c2d56f"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "A",
+      "window": 1,
+      "seed": 1
+    },
+    "id": "history_cbc96f7580"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "A",
+      "window": 1,
+      "seed": 2
+    },
+    "id": "history_f40347a370"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "A",
+      "window": 10,
+      "seed": 0
+    },
+    "id": "history_ecf208751c"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "A",
+      "window": 10,
+      "seed": 1
+    },
+    "id": "history_8c1bdfe015"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "A",
+      "window": 10,
+      "seed": 2
+    },
+    "id": "history_a745a93558"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "A",
+      "window": 25,
+      "seed": 0
+    },
+    "id": "history_a9ae2d7e54"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "A",
+      "window": 25,
+      "seed": 1
+    },
+    "id": "history_1a23dd5163"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "A",
+      "window": 25,
+      "seed": 2
+    },
+    "id": "history_acb6e8bcae"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "A",
+      "window": 100,
+      "seed": 0
+    },
+    "id": "history_f4c2780cd0"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "A",
+      "window": 100,
+      "seed": 1
+    },
+    "id": "history_c1de5b7309"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "A",
+      "window": 100,
+      "seed": 2
+    },
+    "id": "history_d9fff5d0a0"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "A",
+      "window": 200,
+      "seed": 0
+    },
+    "id": "history_8abb5a4532"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "A",
+      "window": 200,
+      "seed": 1
+    },
+    "id": "history_a935c7e45a"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "A",
+      "window": 200,
+      "seed": 2
+    },
+    "id": "history_ac5d6b93fb"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "B",
+      "window": 1,
+      "seed": 0
+    },
+    "id": "history_d77ec26486"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "B",
+      "window": 1,
+      "seed": 1
+    },
+    "id": "history_9768dbe9dc"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "B",
+      "window": 1,
+      "seed": 2
+    },
+    "id": "history_3069962bae"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "B",
+      "window": 10,
+      "seed": 0
+    },
+    "id": "history_a11776297c"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "B",
+      "window": 10,
+      "seed": 1
+    },
+    "id": "history_a59567bd20"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "B",
+      "window": 10,
+      "seed": 2
+    },
+    "id": "history_79190eae89"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "B",
+      "window": 25,
+      "seed": 0
+    },
+    "id": "history_2a985a30f6"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "B",
+      "window": 25,
+      "seed": 1
+    },
+    "id": "history_99042cd49b"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "B",
+      "window": 25,
+      "seed": 2
+    },
+    "id": "history_07e8335c42"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "B",
+      "window": 100,
+      "seed": 0
+    },
+    "id": "history_8a95edb019"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "B",
+      "window": 100,
+      "seed": 1
+    },
+    "id": "history_e76ea367f4"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "B",
+      "window": 100,
+      "seed": 2
+    },
+    "id": "history_946e745551"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "B",
+      "window": 200,
+      "seed": 0
+    },
+    "id": "history_48b0ba13f9"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "B",
+      "window": 200,
+      "seed": 1
+    },
+    "id": "history_87a235b1b1"
+  },
+  {
+    "family": "history",
+    "config": {
+      "subset": "B",
+      "window": 200,
+      "seed": 2
+    },
+    "id": "history_02321e2e19"
+  },
+  {
+    "family": "torque_timing",
+    "config": {
+      "subset": "A",
+      "lag": 0,
+      "seed": 0
+    },
+    "id": "torque_timing_eb9193b8ce"
+  },
+  {
+    "family": "torque_timing",
+    "config": {
+      "subset": "A",
+      "lag": 0,
+      "seed": 1
+    },
+    "id": "torque_timing_9c9247bee2"
+  },
+  {
+    "family": "torque_timing",
+    "config": {
+      "subset": "A",
+      "lag": 0,
+      "seed": 2
+    },
+    "id": "torque_timing_9047c31891"
+  },
+  {
+    "family": "torque_timing",
+    "config": {
+      "subset": "B",
+      "lag": 0,
+      "seed": 0
+    },
+    "id": "torque_timing_f3503ff692"
+  },
+  {
+    "family": "torque_timing",
+    "config": {
+      "subset": "B",
+      "lag": 0,
+      "seed": 1
+    },
+    "id": "torque_timing_46f15bc281"
+  },
+  {
+    "family": "torque_timing",
+    "config": {
+      "subset": "B",
+      "lag": 0,
+      "seed": 2
+    },
+    "id": "torque_timing_c3dfc202a6"
+  },
+  {
+    "family": "torque_timing",
+    "config": {
+      "subset": "G",
+      "lag": 0,
+      "seed": 0
+    },
+    "id": "torque_timing_51f761a0e7"
+  },
+  {
+    "family": "torque_timing",
+    "config": {
+      "subset": "G",
+      "lag": 0,
+      "seed": 1
+    },
+    "id": "torque_timing_dd009b370a"
+  },
+  {
+    "family": "torque_timing",
+    "config": {
+      "subset": "G",
+      "lag": 0,
+      "seed": 2
+    },
+    "id": "torque_timing_9a8e643e0d"
+  },
+  {
+    "family": "single_target",
+    "config": {
+      "subset": "A",
+      "targets": [
+        "true_theta"
+      ],
+      "seed": 0
+    },
+    "id": "single_target_8f488ae902"
+  },
+  {
+    "family": "single_target",
+    "config": {
+      "subset": "A",
+      "targets": [
+        "true_theta"
+      ],
+      "seed": 1
+    },
+    "id": "single_target_2b631e9495"
+  },
+  {
+    "family": "single_target",
+    "config": {
+      "subset": "A",
+      "targets": [
+        "true_theta"
+      ],
+      "seed": 2
+    },
+    "id": "single_target_aec8f8138b"
+  },
+  {
+    "family": "single_target",
+    "config": {
+      "subset": "A",
+      "targets": [
+        "true_omega"
+      ],
+      "seed": 0
+    },
+    "id": "single_target_485b2961b1"
+  },
+  {
+    "family": "single_target",
+    "config": {
+      "subset": "A",
+      "targets": [
+        "true_omega"
+      ],
+      "seed": 1
+    },
+    "id": "single_target_4cb6de9d8a"
+  },
+  {
+    "family": "single_target",
+    "config": {
+      "subset": "A",
+      "targets": [
+        "true_omega"
+      ],
+      "seed": 2
+    },
+    "id": "single_target_50e7b16cdd"
+  },
+  {
+    "family": "single_target",
+    "config": {
+      "subset": "B",
+      "targets": [
+        "true_theta"
+      ],
+      "seed": 0
+    },
+    "id": "single_target_7f1f66702f"
+  },
+  {
+    "family": "single_target",
+    "config": {
+      "subset": "B",
+      "targets": [
+        "true_theta"
+      ],
+      "seed": 1
+    },
+    "id": "single_target_60d713caf3"
+  },
+  {
+    "family": "single_target",
+    "config": {
+      "subset": "B",
+      "targets": [
+        "true_theta"
+      ],
+      "seed": 2
+    },
+    "id": "single_target_2c95c27eb4"
+  },
+  {
+    "family": "single_target",
+    "config": {
+      "subset": "B",
+      "targets": [
+        "true_omega"
+      ],
+      "seed": 0
+    },
+    "id": "single_target_f98ce1a152"
+  },
+  {
+    "family": "single_target",
+    "config": {
+      "subset": "B",
+      "targets": [
+        "true_omega"
+      ],
+      "seed": 1
+    },
+    "id": "single_target_08eaf02ea7"
+  },
+  {
+    "family": "single_target",
+    "config": {
+      "subset": "B",
+      "targets": [
+        "true_omega"
+      ],
+      "seed": 2
+    },
+    "id": "single_target_0bf91c7bb9"
+  },
+  {
+    "family": "shuffled_history_training",
+    "config": {
+      "subset": "A",
+      "shuffle_history": true,
+      "seed": 0
+    },
+    "id": "shuffled_history_training_8f75d47f2b"
+  },
+  {
+    "family": "shuffled_history_training",
+    "config": {
+      "subset": "A",
+      "shuffle_history": true,
+      "seed": 1
+    },
+    "id": "shuffled_history_training_c352a3e5c7"
+  },
+  {
+    "family": "shuffled_history_training",
+    "config": {
+      "subset": "A",
+      "shuffle_history": true,
+      "seed": 2
+    },
+    "id": "shuffled_history_training_cb74f50b24"
+  },
+  {
+    "family": "shuffled_history_training",
+    "config": {
+      "subset": "B",
+      "shuffle_history": true,
+      "seed": 0
+    },
+    "id": "shuffled_history_training_e69ff42b0d"
+  },
+  {
+    "family": "shuffled_history_training",
+    "config": {
+      "subset": "B",
+      "shuffle_history": true,
+      "seed": 1
+    },
+    "id": "shuffled_history_training_757222a190"
+  },
+  {
+    "family": "shuffled_history_training",
+    "config": {
+      "subset": "B",
+      "shuffle_history": true,
+      "seed": 2
+    },
+    "id": "shuffled_history_training_61e4e31f49"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "hidden": 16,
+      "seed": 0
+    },
+    "id": "tuning_ecebfd5cec"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "hidden": 16,
+      "seed": 1
+    },
+    "id": "tuning_ea3f7cd9cd"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "hidden": 16,
+      "seed": 2
+    },
+    "id": "tuning_a26cd1e680"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "hidden": 64,
+      "seed": 0
+    },
+    "id": "tuning_414a75dc38"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "hidden": 64,
+      "seed": 1
+    },
+    "id": "tuning_3cf340bbfa"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "hidden": 64,
+      "seed": 2
+    },
+    "id": "tuning_a6cd4f0432"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "hidden": 128,
+      "seed": 0
+    },
+    "id": "tuning_0a13015605"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "hidden": 128,
+      "seed": 1
+    },
+    "id": "tuning_7a92f26619"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "hidden": 128,
+      "seed": 2
+    },
+    "id": "tuning_3a0415885b"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "layers": 2,
+      "dropout": 0.15,
+      "seed": 0
+    },
+    "id": "tuning_ea4df068cf"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "layers": 2,
+      "dropout": 0.15,
+      "seed": 1
+    },
+    "id": "tuning_5fb8a92043"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "layers": 2,
+      "dropout": 0.15,
+      "seed": 2
+    },
+    "id": "tuning_be8d16e6f9"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "lr": 0.0003,
+      "seed": 0
+    },
+    "id": "tuning_2c0daabfd7"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "lr": 0.0003,
+      "seed": 1
+    },
+    "id": "tuning_8c4a396cf6"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "lr": 0.0003,
+      "seed": 2
+    },
+    "id": "tuning_e1f9feca54"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "lr": 0.003,
+      "seed": 0
+    },
+    "id": "tuning_7501bb4de9"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "lr": 0.003,
+      "seed": 1
+    },
+    "id": "tuning_f7e7cef482"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "lr": 0.003,
+      "seed": 2
+    },
+    "id": "tuning_e475fb3cf1"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "batch": 32,
+      "seed": 0
+    },
+    "id": "tuning_22c86c42cf"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "batch": 32,
+      "seed": 1
+    },
+    "id": "tuning_406c687bde"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "batch": 32,
+      "seed": 2
+    },
+    "id": "tuning_fb01ef8814"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "batch": 64,
+      "seed": 0
+    },
+    "id": "tuning_eedd2a420f"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "batch": 64,
+      "seed": 1
+    },
+    "id": "tuning_aa683869b4"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "batch": 64,
+      "seed": 2
+    },
+    "id": "tuning_f102ffe775"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "weight_decay": 0.001,
+      "seed": 0
+    },
+    "id": "tuning_ac9838203b"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "weight_decay": 0.001,
+      "seed": 1
+    },
+    "id": "tuning_12a25915e1"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "weight_decay": 0.001,
+      "seed": 2
+    },
+    "id": "tuning_55bf7fdc92"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "loss": "huber",
+      "seed": 0
+    },
+    "id": "tuning_09c3f34204"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "loss": "huber",
+      "seed": 1
+    },
+    "id": "tuning_24a6438514"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "A",
+      "loss": "huber",
+      "seed": 2
+    },
+    "id": "tuning_dd1dc4573d"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "hidden": 16,
+      "seed": 0
+    },
+    "id": "tuning_4d486fdbd9"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "hidden": 16,
+      "seed": 1
+    },
+    "id": "tuning_b7351f95b3"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "hidden": 16,
+      "seed": 2
+    },
+    "id": "tuning_0dba31ae14"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "hidden": 64,
+      "seed": 0
+    },
+    "id": "tuning_202bfa19a9"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "hidden": 64,
+      "seed": 1
+    },
+    "id": "tuning_f9d410da90"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "hidden": 64,
+      "seed": 2
+    },
+    "id": "tuning_143e59f883"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "hidden": 128,
+      "seed": 0
+    },
+    "id": "tuning_b82e5e6c18"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "hidden": 128,
+      "seed": 1
+    },
+    "id": "tuning_fa67da682d"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "hidden": 128,
+      "seed": 2
+    },
+    "id": "tuning_cf1d613d60"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "layers": 2,
+      "dropout": 0.15,
+      "seed": 0
+    },
+    "id": "tuning_69057912b5"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "layers": 2,
+      "dropout": 0.15,
+      "seed": 1
+    },
+    "id": "tuning_44e1db1b6b"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "layers": 2,
+      "dropout": 0.15,
+      "seed": 2
+    },
+    "id": "tuning_fafcede6f8"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "lr": 0.0003,
+      "seed": 0
+    },
+    "id": "tuning_f0a2478cfe"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "lr": 0.0003,
+      "seed": 1
+    },
+    "id": "tuning_415971850d"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "lr": 0.0003,
+      "seed": 2
+    },
+    "id": "tuning_56433c7bcb"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "lr": 0.003,
+      "seed": 0
+    },
+    "id": "tuning_34b5ce0b4b"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "lr": 0.003,
+      "seed": 1
+    },
+    "id": "tuning_94538850c3"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "lr": 0.003,
+      "seed": 2
+    },
+    "id": "tuning_6ea0a20a08"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "batch": 32,
+      "seed": 0
+    },
+    "id": "tuning_f73f0b7c0a"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "batch": 32,
+      "seed": 1
+    },
+    "id": "tuning_c5411da15d"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "batch": 32,
+      "seed": 2
+    },
+    "id": "tuning_719dfbec3e"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "batch": 64,
+      "seed": 0
+    },
+    "id": "tuning_eee771f96a"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "batch": 64,
+      "seed": 1
+    },
+    "id": "tuning_3558a3d95b"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "batch": 64,
+      "seed": 2
+    },
+    "id": "tuning_598f3935a8"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "weight_decay": 0.001,
+      "seed": 0
+    },
+    "id": "tuning_bd3cee470c"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "weight_decay": 0.001,
+      "seed": 1
+    },
+    "id": "tuning_b927af3886"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "weight_decay": 0.001,
+      "seed": 2
+    },
+    "id": "tuning_3015e59980"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "loss": "huber",
+      "seed": 0
+    },
+    "id": "tuning_194a5bc016"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "loss": "huber",
+      "seed": 1
+    },
+    "id": "tuning_d55444f036"
+  },
+  {
+    "family": "tuning",
+    "config": {
+      "subset": "B",
+      "loss": "huber",
+      "seed": 2
+    },
+    "id": "tuning_2ebb0a5129"
+  }
+]

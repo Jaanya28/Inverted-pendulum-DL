@@ -1,0 +1,149 @@
+[
+  {
+    "name": "reference",
+    "episode_id": 101,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/reference.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/reference.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_101.csv"
+  },
+  {
+    "name": "angle_negative",
+    "episode_id": 102,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/angle_negative.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/angle_negative.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_102.csv"
+  },
+  {
+    "name": "angle_positive",
+    "episode_id": 103,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/angle_positive.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/angle_positive.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_103.csv"
+  },
+  {
+    "name": "velocity_negative",
+    "episode_id": 104,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/velocity_negative.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/velocity_negative.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_104.csv"
+  },
+  {
+    "name": "velocity_positive",
+    "episode_id": 105,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/velocity_positive.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/velocity_positive.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_105.csv"
+  },
+  {
+    "name": "phase_new",
+    "episode_id": 106,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/phase_new.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/phase_new.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_106.csv"
+  },
+  {
+    "name": "frequency_low",
+    "episode_id": 107,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/frequency_low.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/frequency_low.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_107.csv"
+  },
+  {
+    "name": "frequency_high",
+    "episode_id": 108,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/frequency_high.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/frequency_high.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_108.csv"
+  },
+  {
+    "name": "amplitude_low",
+    "episode_id": 109,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/amplitude_low.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/amplitude_low.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_109.csv"
+  },
+  {
+    "name": "amplitude_high",
+    "episode_id": 110,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/amplitude_high.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/amplitude_high.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_110.csv"
+  },
+  {
+    "name": "gain_low",
+    "episode_id": 111,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/gain_low.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/gain_low.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_111.csv"
+  },
+  {
+    "name": "gain_high",
+    "episode_id": 112,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/gain_high.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/gain_high.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_112.csv"
+  },
+  {
+    "name": "mass_low",
+    "episode_id": 113,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/mass_low.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/mass_low.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_113.csv"
+  },
+  {
+    "name": "mass_high",
+    "episode_id": 114,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/mass_high.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/mass_high.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_114.csv"
+  },
+  {
+    "name": "length_short",
+    "episode_id": 115,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/length_short.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/length_short.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_115.csv"
+  },
+  {
+    "name": "length_long",
+    "episode_id": 116,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/length_long.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/length_long.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_116.csv"
+  },
+  {
+    "name": "disturbance_positive",
+    "episode_id": 117,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/disturbance_positive.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/disturbance_positive.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_117.csv"
+  },
+  {
+    "name": "disturbance_negative",
+    "episode_id": 118,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/disturbance_negative.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/disturbance_negative.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_118.csv"
+  },
+  {
+    "name": "combined_1",
+    "episode_id": 119,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/combined_1.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/combined_1.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_119.csv"
+  },
+  {
+    "name": "combined_2",
+    "episode_id": 120,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/combined_2.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/combined_2.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_120.csv"
+  },
+  {
+    "name": "corrected_upright_rod",
+    "episode_id": 121,
+    "world": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/worlds/corrected_upright_rod.wbt",
+    "config": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/corrected_upright_rod.json",
+    "output": "/Users/Hp/Documents/ChatGPT/DL-NEW/results/gru/fresh_simulations/data/episode_121.csv"
+  }
+]

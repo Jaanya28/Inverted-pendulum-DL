@@ -1,0 +1,74 @@
+[
+  {
+    "episode_id": 5,
+    "segment": "all",
+    "output": "true_theta",
+    "n": 2796,
+    "rmse": 0.0025145409363304424,
+    "mae": 0.0019310439385406514,
+    "bias": -0.0011666807399843872,
+    "p95_abs_error": 0.005190458279541087,
+    "subset": "A",
+    "seed": 2
+  },
+  {
+    "episode_id": 5,
+    "segment": "all",
+    "output": "true_omega",
+    "n": 2796,
+    "rmse": 0.0037119897557469895,
+    "mae": 0.0030986499144953165,
+    "bias": -0.0009340294815183992,
+    "p95_abs_error": 0.006658818496851883,
+    "subset": "A",
+    "seed": 2
+  },
+  {
+    "episode_id": 5,
+    "segment": "transient",
+    "output": "true_theta",
+    "n": 295,
+    "rmse": 0.003390663289093641,
+    "mae": 0.0026997378666919025,
+    "bias": -0.0023522251224367173,
+    "p95_abs_error": 0.006690376050836388,
+    "subset": "A",
+    "seed": 2
+  },
+  {
+    "episode_id": 5,
+    "segment": "transient",
+    "output": "true_omega",
+    "n": 295,
+    "rmse": 0.004259111713749165,
+    "mae": 0.003735237606731507,
+    "bias": -0.001351549483537957,
+    "p95_abs_error": 0.006666069718868006,
+    "subset": "A",
+    "seed": 2
+  },
+  {
+    "episode_id": 5,
+    "segment": "later",
+    "output": "true_theta",
+    "n": 2501,
+    "rmse": 0.002390118368010357,
+    "mae": 0.0018403743228650742,
+    "bias": -0.001026842438175736,
+    "p95_abs_error": 0.004992791033624794,
+    "subset": "A",
+    "seed": 2
+  },
+  {
+    "episode_id": 5,
+    "segment": "later",
+    "output": "true_omega",
+    "n": 2501,
+    "rmse": 0.003642040126565298,
+    "mae": 0.0030235626017365495,
+    "bias": -0.0008847818203445609,
+    "p95_abs_error": 0.0066580476710018655,
+    "subset": "A",
+    "seed": 2
+  }
+]

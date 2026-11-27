@@ -1,0 +1,82 @@
+{
+  "dataset": "results/final_handoff/pendulum_dataset_5episodes_gt.csv",
+  "sha256": "e77738c267a96ce251cd557367d55c34b2d0ef49259a644912dcf300c6fe00e2",
+  "rows": 14997,
+  "columns": [
+    "timestamp",
+    "acc_x",
+    "acc_y",
+    "acc_z",
+    "gyro_x",
+    "gyro_y",
+    "gyro_z",
+    "torque",
+    "true_theta",
+    "true_omega",
+    "episode_id"
+  ],
+  "constant_channels": [
+    "acc_z",
+    "gyro_x",
+    "gyro_y"
+  ],
+  "gyro_max_abs_target_error": 0.0,
+  "episodes": {
+    "1": {
+      "rows": 2999,
+      "start": 0.01,
+      "end": 29.99,
+      "initial_theta": -0.14948656,
+      "theta_min": -0.21295619,
+      "theta_max": 0.21388141,
+      "raw_rows": 3000,
+      "shared_rows_different": 806,
+      "raw_initial_theta": 0.00131264
+    },
+    "2": {
+      "rows": 2999,
+      "start": 0.01,
+      "end": 29.99,
+      "initial_theta": -0.07415504,
+      "theta_min": -0.21297441,
+      "theta_max": 0.21387822,
+      "raw_rows": 2999,
+      "shared_rows_different": 0,
+      "raw_initial_theta": -0.07415504
+    },
+    "3": {
+      "rows": 3000,
+      "start": 0.01,
+      "end": 30.0,
+      "initial_theta": 0.00131264,
+      "theta_min": -0.21298773,
+      "theta_max": 0.21387432,
+      "raw_rows": 3000,
+      "shared_rows_different": 0,
+      "raw_initial_theta": 0.00131264
+    },
+    "4": {
+      "rows": 2999,
+      "start": 0.01,
+      "end": 29.99,
+      "initial_theta": 0.07664632,
+      "theta_min": -0.21300245,
+      "theta_max": 0.21386971,
+      "raw_rows": 2999,
+      "shared_rows_different": 0,
+      "raw_initial_theta": 0.07664632
+    },
+    "5": {
+      "rows": 3000,
+      "start": 0.01,
+      "end": 30.0,
+      "initial_theta": 0.15211164,
+      "theta_min": -0.21301645,
+      "theta_max": 0.21406929,
+      "raw_rows": 3000,
+      "shared_rows_different": 0,
+      "raw_initial_theta": 0.15211164
+    }
+  },
+  "provenance_limitation": "Episode 1 in combined data differs from retained raw episode. No reconstruction script or replacement source is available. Combined handoff is used as supplied, not claimed to be reconstructed or independently validated simulation output."
+}

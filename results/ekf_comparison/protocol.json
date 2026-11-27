@@ -1,0 +1,80 @@
+{
+  "dataset_sha256": "e77738c267a96ce251cd557367d55c34b2d0ef49259a644912dcf300c6fe00e2",
+  "train": [
+    1,
+    2,
+    3
+  ],
+  "validation": [
+    4
+  ],
+  "test": [
+    5
+  ],
+  "score_start": 2.05,
+  "conditions": [
+    [
+      "clean",
+      1
+    ],
+    [
+      "acc_noise",
+      1
+    ],
+    [
+      "gyro_noise",
+      1
+    ],
+    [
+      "noise",
+      1
+    ],
+    [
+      "noise",
+      3
+    ],
+    [
+      "bias",
+      1
+    ],
+    [
+      "drift",
+      1
+    ],
+    [
+      "dropout",
+      1
+    ],
+    [
+      "delay",
+      1
+    ],
+    [
+      "rate50",
+      1
+    ],
+    [
+      "rate25",
+      1
+    ],
+    [
+      "torque_noise",
+      1
+    ]
+  ],
+  "corruption_seed": 910,
+  "q_grid": [
+    1.0,
+    100.0,
+    10000.0,
+    1000000.0
+  ],
+  "r_grid": [
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "model": "offset-cylinder discrete kinematics v1",
+  "history_sensitivity": 50
+}

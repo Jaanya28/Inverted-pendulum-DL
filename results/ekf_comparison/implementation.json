@@ -1,0 +1,13 @@
+{
+  "python": "3.13.5",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2"
+  },
+  "source_hashes": {
+    "ekf_model.py": "fbd1556a6dcc7d1fc552e798de57e6e71ccd154515c89fc0ef5cfa4e24b9ac63",
+    "compare_ekf_gru.py": "6f062304daf2aff71060aa15cbd8ad40a8dccfb7c3db97598e66ce259cda9d2d",
+    "preprocess.py": "28efce8ecde073178bab5bb5a81dd7af97aa066414f67a7983584aba579a3128"
+  }
+}

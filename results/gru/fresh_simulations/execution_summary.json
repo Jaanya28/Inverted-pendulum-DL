@@ -1,0 +1,8 @@
+[
+  {
+    "settled": false,
+    "samples": 0,
+    "execution_failure": "timeout",
+    "scenario": "reference"
+  }
+]

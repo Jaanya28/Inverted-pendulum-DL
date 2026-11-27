@@ -1,0 +1,1058 @@
+[
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-12,
+      1e-10
+    ],
+    "r_diag": [
+      4.145325493381914e-09,
+      4.4060847588027687e-07,
+      1.0000000000000001e-11
+    ],
+    "q_multiplier": 1.0,
+    "r_multiplier": 0.1,
+    "calibration": "clean",
+    "validation_mse": 1.153829330230936e-09,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-12,
+      1e-10
+    ],
+    "r_diag": [
+      4.145325493381914e-08,
+      4.406084758802769e-06,
+      1e-10
+    ],
+    "q_multiplier": 1.0,
+    "r_multiplier": 1.0,
+    "calibration": "clean",
+    "validation_mse": 1.7212407433517863e-10,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-12,
+      1e-10
+    ],
+    "r_diag": [
+      4.145325493381914e-07,
+      4.4060847588027686e-05,
+      1e-09
+    ],
+    "q_multiplier": 1.0,
+    "r_multiplier": 10.0,
+    "calibration": "clean",
+    "validation_mse": 2.2321794349189287e-10,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-12,
+      1e-10
+    ],
+    "r_diag": [
+      4.145325493381914e-06,
+      0.00044060847588027686,
+      1e-08
+    ],
+    "q_multiplier": 1.0,
+    "r_multiplier": 100.0,
+    "calibration": "clean",
+    "validation_mse": 5.1761424556561e-10,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-10,
+      1e-08
+    ],
+    "r_diag": [
+      4.145325493381914e-09,
+      4.4060847588027687e-07,
+      1.0000000000000001e-11
+    ],
+    "q_multiplier": 100.0,
+    "r_multiplier": 0.1,
+    "calibration": "clean",
+    "validation_mse": 3.428900627215657e-06,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-10,
+      1e-08
+    ],
+    "r_diag": [
+      4.145325493381914e-08,
+      4.406084758802769e-06,
+      1e-10
+    ],
+    "q_multiplier": 100.0,
+    "r_multiplier": 1.0,
+    "calibration": "clean",
+    "validation_mse": 9.777700169000277e-08,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-10,
+      1e-08
+    ],
+    "r_diag": [
+      4.145325493381914e-07,
+      4.4060847588027686e-05,
+      1e-09
+    ],
+    "q_multiplier": 100.0,
+    "r_multiplier": 10.0,
+    "calibration": "clean",
+    "validation_mse": 1.153827391918419e-09,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-10,
+      1e-08
+    ],
+    "r_diag": [
+      4.145325493381914e-06,
+      0.00044060847588027686,
+      1e-08
+    ],
+    "q_multiplier": 100.0,
+    "r_multiplier": 100.0,
+    "calibration": "clean",
+    "validation_mse": 1.7212687952624214e-10,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-08,
+      1e-06
+    ],
+    "r_diag": [
+      4.145325493381914e-09,
+      4.4060847588027687e-07,
+      1.0000000000000001e-11
+    ],
+    "q_multiplier": 10000.0,
+    "r_multiplier": 0.1,
+    "calibration": "clean",
+    "validation_mse": 6.783890062732568e-05,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-08,
+      1e-06
+    ],
+    "r_diag": [
+      4.145325493381914e-08,
+      4.406084758802769e-06,
+      1e-10
+    ],
+    "q_multiplier": 10000.0,
+    "r_multiplier": 1.0,
+    "calibration": "clean",
+    "validation_mse": 2.1585945268659257e-05,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-08,
+      1e-06
+    ],
+    "r_diag": [
+      4.145325493381914e-07,
+      4.4060847588027686e-05,
+      1e-09
+    ],
+    "q_multiplier": 10000.0,
+    "r_multiplier": 10.0,
+    "calibration": "clean",
+    "validation_mse": 3.4288982673878e-06,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-08,
+      1e-06
+    ],
+    "r_diag": [
+      4.145325493381914e-06,
+      0.00044060847588027686,
+      1e-08
+    ],
+    "q_multiplier": 10000.0,
+    "r_multiplier": 100.0,
+    "calibration": "clean",
+    "validation_mse": 9.777637648384345e-08,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-06,
+      0.0001
+    ],
+    "r_diag": [
+      4.145325493381914e-09,
+      4.4060847588027687e-07,
+      1.0000000000000001e-11
+    ],
+    "q_multiplier": 1000000.0,
+    "r_multiplier": 0.1,
+    "calibration": "clean",
+    "validation_mse": 0.0006593641833784337,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-06,
+      0.0001
+    ],
+    "r_diag": [
+      4.145325493381914e-08,
+      4.406084758802769e-06,
+      1e-10
+    ],
+    "q_multiplier": 1000000.0,
+    "r_multiplier": 1.0,
+    "calibration": "clean",
+    "validation_mse": 0.0002536736736651936,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-06,
+      0.0001
+    ],
+    "r_diag": [
+      4.145325493381914e-07,
+      4.4060847588027686e-05,
+      1e-09
+    ],
+    "q_multiplier": 1000000.0,
+    "r_multiplier": 10.0,
+    "calibration": "clean",
+    "validation_mse": 6.783890062733292e-05,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-06,
+      0.0001
+    ],
+    "r_diag": [
+      4.145325493381914e-06,
+      0.00044060847588027686,
+      1e-08
+    ],
+    "q_multiplier": 1000000.0,
+    "r_multiplier": 100.0,
+    "calibration": "clean",
+    "validation_mse": 2.158594489663002e-05,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-12,
+      1e-10
+    ],
+    "r_diag": [
+      0.0045997771301768955,
+      0.00332255587136362,
+      0.00018258894510661801
+    ],
+    "q_multiplier": 1.0,
+    "r_multiplier": 0.1,
+    "calibration": "augmented",
+    "validation_mse": 1.9448872132407297e-08,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-12,
+      1e-10
+    ],
+    "r_diag": [
+      0.04599777130176895,
+      0.0332255587136362,
+      0.00182588945106618
+    ],
+    "q_multiplier": 1.0,
+    "r_multiplier": 1.0,
+    "calibration": "augmented",
+    "validation_mse": 1.9447576013853674e-08,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-12,
+      1e-10
+    ],
+    "r_diag": [
+      0.4599777130176895,
+      0.332255587136362,
+      0.018258894510661802
+    ],
+    "q_multiplier": 1.0,
+    "r_multiplier": 10.0,
+    "calibration": "augmented",
+    "validation_mse": 1.944488184938251e-08,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-12,
+      1e-10
+    ],
+    "r_diag": [
+      4.599777130176895,
+      3.3225558713636203,
+      0.18258894510661802
+    ],
+    "q_multiplier": 1.0,
+    "r_multiplier": 100.0,
+    "calibration": "augmented",
+    "validation_mse": 1.942548579976954e-08,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-10,
+      1e-08
+    ],
+    "r_diag": [
+      0.0045997771301768955,
+      0.00332255587136362,
+      0.00018258894510661801
+    ],
+    "q_multiplier": 100.0,
+    "r_multiplier": 0.1,
+    "calibration": "augmented",
+    "validation_mse": 1.956370274138882e-08,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-10,
+      1e-08
+    ],
+    "r_diag": [
+      0.04599777130176895,
+      0.0332255587136362,
+      0.00182588945106618
+    ],
+    "q_multiplier": 100.0,
+    "r_multiplier": 1.0,
+    "calibration": "augmented",
+    "validation_mse": 1.9459035941378938e-08,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-10,
+      1e-08
+    ],
+    "r_diag": [
+      0.4599777130176895,
+      0.332255587136362,
+      0.018258894510661802
+    ],
+    "q_multiplier": 100.0,
+    "r_multiplier": 10.0,
+    "calibration": "augmented",
+    "validation_mse": 1.944602444248509e-08,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-10,
+      1e-08
+    ],
+    "r_diag": [
+      4.599777130176895,
+      3.3225558713636203,
+      0.18258894510661802
+    ],
+    "q_multiplier": 100.0,
+    "r_multiplier": 100.0,
+    "calibration": "augmented",
+    "validation_mse": 1.94255976229721e-08,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-08,
+      1e-06
+    ],
+    "r_diag": [
+      0.0045997771301768955,
+      0.00332255587136362,
+      0.00018258894510661801
+    ],
+    "q_multiplier": 10000.0,
+    "r_multiplier": 0.1,
+    "calibration": "augmented",
+    "validation_mse": 3.3461548903692675e-08,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-08,
+      1e-06
+    ],
+    "r_diag": [
+      0.04599777130176895,
+      0.0332255587136362,
+      0.00182588945106618
+    ],
+    "q_multiplier": 10000.0,
+    "r_multiplier": 1.0,
+    "calibration": "augmented",
+    "validation_mse": 2.062731529872886e-08,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-08,
+      1e-06
+    ],
+    "r_diag": [
+      0.4599777130176895,
+      0.332255587136362,
+      0.018258894510661802
+    ],
+    "q_multiplier": 10000.0,
+    "r_multiplier": 10.0,
+    "calibration": "augmented",
+    "validation_mse": 1.95604983400816e-08,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-08,
+      1e-06
+    ],
+    "r_diag": [
+      4.599777130176895,
+      3.3225558713636203,
+      0.18258894510661802
+    ],
+    "q_multiplier": 10000.0,
+    "r_multiplier": 100.0,
+    "calibration": "augmented",
+    "validation_mse": 1.9436781810049256e-08,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-06,
+      0.0001
+    ],
+    "r_diag": [
+      0.0045997771301768955,
+      0.00332255587136362,
+      0.00018258894510661801
+    ],
+    "q_multiplier": 1000000.0,
+    "r_multiplier": 0.1,
+    "calibration": "augmented",
+    "validation_mse": 8.22174742695536e-06,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-06,
+      0.0001
+    ],
+    "r_diag": [
+      0.04599777130176895,
+      0.0332255587136362,
+      0.00182588945106618
+    ],
+    "q_multiplier": 1000000.0,
+    "r_multiplier": 1.0,
+    "calibration": "augmented",
+    "validation_mse": 3.630869852562618e-07,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-06,
+      0.0001
+    ],
+    "r_diag": [
+      0.4599777130176895,
+      0.332255587136362,
+      0.018258894510661802
+    ],
+    "q_multiplier": 1000000.0,
+    "r_multiplier": 10.0,
+    "calibration": "augmented",
+    "validation_mse": 3.33749550088159e-08,
+    "status": "ok"
+  },
+  {
+    "subset": "A",
+    "q_diag": [
+      1e-06,
+      0.0001
+    ],
+    "r_diag": [
+      4.599777130176895,
+      3.3225558713636203,
+      0.18258894510661802
+    ],
+    "q_multiplier": 1000000.0,
+    "r_multiplier": 100.0,
+    "calibration": "augmented",
+    "validation_mse": 2.057448366308401e-08,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-12,
+      1e-10
+    ],
+    "r_diag": [
+      4.145325493381914e-09,
+      4.4060847588027687e-07
+    ],
+    "q_multiplier": 1.0,
+    "r_multiplier": 0.1,
+    "calibration": "clean",
+    "validation_mse": 2.62888863430585e-05,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-12,
+      1e-10
+    ],
+    "r_diag": [
+      4.145325493381914e-08,
+      4.406084758802769e-06
+    ],
+    "q_multiplier": 1.0,
+    "r_multiplier": 1.0,
+    "calibration": "clean",
+    "validation_mse": 2.5796779560065136e-05,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-12,
+      1e-10
+    ],
+    "r_diag": [
+      4.145325493381914e-07,
+      4.4060847588027686e-05
+    ],
+    "q_multiplier": 1.0,
+    "r_multiplier": 10.0,
+    "calibration": "clean",
+    "validation_mse": 2.5860411419376923e-05,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-12,
+      1e-10
+    ],
+    "r_diag": [
+      4.145325493381914e-06,
+      0.00044060847588027686
+    ],
+    "q_multiplier": 1.0,
+    "r_multiplier": 100.0,
+    "calibration": "clean",
+    "validation_mse": 2.5866110834592686e-05,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-10,
+      1e-08
+    ],
+    "r_diag": [
+      4.145325493381914e-09,
+      4.4060847588027687e-07
+    ],
+    "q_multiplier": 100.0,
+    "r_multiplier": 0.1,
+    "calibration": "clean",
+    "validation_mse": 1.7262528742679575e-05,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-10,
+      1e-08
+    ],
+    "r_diag": [
+      4.145325493381914e-08,
+      4.406084758802769e-06
+    ],
+    "q_multiplier": 100.0,
+    "r_multiplier": 1.0,
+    "calibration": "clean",
+    "validation_mse": 2.168323185336414e-05,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-10,
+      1e-08
+    ],
+    "r_diag": [
+      4.145325493381914e-07,
+      4.4060847588027686e-05
+    ],
+    "q_multiplier": 100.0,
+    "r_multiplier": 10.0,
+    "calibration": "clean",
+    "validation_mse": 2.5281283360513382e-05,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-10,
+      1e-08
+    ],
+    "r_diag": [
+      4.145325493381914e-06,
+      0.00044060847588027686
+    ],
+    "q_multiplier": 100.0,
+    "r_multiplier": 100.0,
+    "calibration": "clean",
+    "validation_mse": 2.58056624888545e-05,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-08,
+      1e-06
+    ],
+    "r_diag": [
+      4.145325493381914e-09,
+      4.4060847588027687e-07
+    ],
+    "q_multiplier": 10000.0,
+    "r_multiplier": 0.1,
+    "calibration": "clean",
+    "validation_mse": 0.00013772016902351456,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-08,
+      1e-06
+    ],
+    "r_diag": [
+      4.145325493381914e-08,
+      4.406084758802769e-06
+    ],
+    "q_multiplier": 10000.0,
+    "r_multiplier": 1.0,
+    "calibration": "clean",
+    "validation_mse": 3.918635853299708e-05,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-08,
+      1e-06
+    ],
+    "r_diag": [
+      4.145325493381914e-07,
+      4.4060847588027686e-05
+    ],
+    "q_multiplier": 10000.0,
+    "r_multiplier": 10.0,
+    "calibration": "clean",
+    "validation_mse": 1.5671921498261963e-05,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-08,
+      1e-06
+    ],
+    "r_diag": [
+      4.145325493381914e-06,
+      0.00044060847588027686
+    ],
+    "q_multiplier": 10000.0,
+    "r_multiplier": 100.0,
+    "calibration": "clean",
+    "validation_mse": 2.1707623826437207e-05,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-06,
+      0.0001
+    ],
+    "r_diag": [
+      4.145325493381914e-09,
+      4.4060847588027687e-07
+    ],
+    "q_multiplier": 1000000.0,
+    "r_multiplier": 0.1,
+    "calibration": "clean",
+    "validation_mse": 0.636892311627843,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-06,
+      0.0001
+    ],
+    "r_diag": [
+      4.145325493381914e-08,
+      4.406084758802769e-06
+    ],
+    "q_multiplier": 1000000.0,
+    "r_multiplier": 1.0,
+    "calibration": "clean",
+    "validation_mse": 0.00034486754333859656,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-06,
+      0.0001
+    ],
+    "r_diag": [
+      4.145325493381914e-07,
+      4.4060847588027686e-05
+    ],
+    "q_multiplier": 1000000.0,
+    "r_multiplier": 10.0,
+    "calibration": "clean",
+    "validation_mse": 0.0001377201690237441,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-06,
+      0.0001
+    ],
+    "r_diag": [
+      4.145325493381914e-06,
+      0.00044060847588027686
+    ],
+    "q_multiplier": 1000000.0,
+    "r_multiplier": 100.0,
+    "calibration": "clean",
+    "validation_mse": 3.918556183237444e-05,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-12,
+      1e-10
+    ],
+    "r_diag": [
+      0.0045997771301768955,
+      0.00332255587136362
+    ],
+    "q_multiplier": 1.0,
+    "r_multiplier": 0.1,
+    "calibration": "augmented",
+    "validation_mse": 0.00012331474319275963,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-12,
+      1e-10
+    ],
+    "r_diag": [
+      0.04599777130176895,
+      0.0332255587136362
+    ],
+    "q_multiplier": 1.0,
+    "r_multiplier": 1.0,
+    "calibration": "augmented",
+    "validation_mse": 0.00012331426768073749,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-12,
+      1e-10
+    ],
+    "r_diag": [
+      0.4599777130176895,
+      0.332255587136362
+    ],
+    "q_multiplier": 1.0,
+    "r_multiplier": 10.0,
+    "calibration": "augmented",
+    "validation_mse": 0.0001233295112393705,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-12,
+      1e-10
+    ],
+    "r_diag": [
+      4.599777130176895,
+      3.3225558713636203
+    ],
+    "q_multiplier": 1.0,
+    "r_multiplier": 100.0,
+    "calibration": "augmented",
+    "validation_mse": 0.00012348158313869707,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-10,
+      1e-08
+    ],
+    "r_diag": [
+      0.0045997771301768955,
+      0.00332255587136362
+    ],
+    "q_multiplier": 100.0,
+    "r_multiplier": 0.1,
+    "calibration": "augmented",
+    "validation_mse": 0.00012330396830925435,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-10,
+      1e-08
+    ],
+    "r_diag": [
+      0.04599777130176895,
+      0.0332255587136362
+    ],
+    "q_multiplier": 100.0,
+    "r_multiplier": 1.0,
+    "calibration": "augmented",
+    "validation_mse": 0.00012331319013153053,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-10,
+      1e-08
+    ],
+    "r_diag": [
+      0.4599777130176895,
+      0.332255587136362
+    ],
+    "q_multiplier": 100.0,
+    "r_multiplier": 10.0,
+    "calibration": "augmented",
+    "validation_mse": 0.00012332940343100788,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-10,
+      1e-08
+    ],
+    "r_diag": [
+      4.599777130176895,
+      3.3225558713636203
+    ],
+    "q_multiplier": 100.0,
+    "r_multiplier": 100.0,
+    "calibration": "augmented",
+    "validation_mse": 0.00012348157226363117,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-08,
+      1e-06
+    ],
+    "r_diag": [
+      0.0045997771301768955,
+      0.00332255587136362
+    ],
+    "q_multiplier": 10000.0,
+    "r_multiplier": 0.1,
+    "calibration": "augmented",
+    "validation_mse": 0.00012225011297882008,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-08,
+      1e-06
+    ],
+    "r_diag": [
+      0.04599777130176895,
+      0.0332255587136362
+    ],
+    "q_multiplier": 10000.0,
+    "r_multiplier": 1.0,
+    "calibration": "augmented",
+    "validation_mse": 0.00012320567604285672,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-08,
+      1e-06
+    ],
+    "r_diag": [
+      0.4599777130176895,
+      0.332255587136362
+    ],
+    "q_multiplier": 10000.0,
+    "r_multiplier": 10.0,
+    "calibration": "augmented",
+    "validation_mse": 0.0001233186250078449,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-08,
+      1e-06
+    ],
+    "r_diag": [
+      4.599777130176895,
+      3.3225558713636203
+    ],
+    "q_multiplier": 10000.0,
+    "r_multiplier": 100.0,
+    "calibration": "augmented",
+    "validation_mse": 0.00012348048478068882,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-06,
+      0.0001
+    ],
+    "r_diag": [
+      0.0045997771301768955,
+      0.00332255587136362
+    ],
+    "q_multiplier": 1000000.0,
+    "r_multiplier": 0.1,
+    "calibration": "augmented",
+    "validation_mse": 9.096463774882529e-05,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-06,
+      0.0001
+    ],
+    "r_diag": [
+      0.04599777130176895,
+      0.0332255587136362
+    ],
+    "q_multiplier": 1000000.0,
+    "r_multiplier": 1.0,
+    "calibration": "augmented",
+    "validation_mse": 0.00011444317231189528,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-06,
+      0.0001
+    ],
+    "r_diag": [
+      0.4599777130176895,
+      0.332255587136362
+    ],
+    "q_multiplier": 1000000.0,
+    "r_multiplier": 10.0,
+    "calibration": "augmented",
+    "validation_mse": 0.00012226442387510686,
+    "status": "ok"
+  },
+  {
+    "subset": "B",
+    "q_diag": [
+      1e-06,
+      0.0001
+    ],
+    "r_diag": [
+      4.599777130176895,
+      3.3225558713636203
+    ],
+    "q_multiplier": 1000000.0,
+    "r_multiplier": 100.0,
+    "calibration": "augmented",
+    "validation_mse": 0.00012337198111401349,
+    "status": "ok"
+  }
+]

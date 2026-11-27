@@ -1,0 +1,22 @@
+{
+  "subset": "B",
+  "seed": 2,
+  "hidden": 32,
+  "layers": 1,
+  "chunk": 100,
+  "epochs": 35,
+  "best_epoch": 34,
+  "best_val_mse": 0.002279325621202588,
+  "training_seconds": 15.685009250068106,
+  "train": [
+    1,
+    2,
+    3
+  ],
+  "validation": [
+    4
+  ],
+  "test": [
+    5
+  ]
+}
