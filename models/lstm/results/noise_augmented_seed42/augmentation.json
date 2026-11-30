@@ -1,0 +1,20 @@
+{
+  "kind": "gaussian_sensor_noise",
+  "seed": 10042,
+  "physical_std": {
+    "acc_x": 0.15,
+    "acc_y": 0.15,
+    "gyro_z": 0.03,
+    "interval_torque": 0.0
+  },
+  "units": [
+    "m/s^2",
+    "m/s^2",
+    "rad/s",
+    "N m"
+  ],
+  "sampling": "One noise value per source row and feature, resampled every epoch",
+  "rng": "numpy.default_rng(SeedSequence([noise_seed, zero_based_epoch]))",
+  "scope": "Training episodes only; validation and final baseline evaluation stay clean",
+  "targets": "Unchanged physical-unit reference states"
+}

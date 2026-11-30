@@ -4,6 +4,8 @@ This baseline estimates angle and angular velocity from the existing fixed-pivot
 
 The model folder contains `model.py` for architecture and inference, `train.py` for training and evaluation, and `results/` for saved runs.
 
+Training, data checks and evaluation are shared with the MLP through `models/training.py`. Batched inference and input normalization use `models/inference.py`.
+
 ## Run training
 
 Install the project dependencies and run from the repository root
@@ -84,6 +86,16 @@ Artifacts are saved under `models/lstm/results/baseline_seed42/`. Validation sel
 
 The checkpoint has 18,050 trainable parameters. The first run measured approximately 0.316 ms for a single-window CPU forward pass after warm-up. This timing covers recomputing the complete 50-sample window from already normalized inputs. File loading, normalization, window assembly and controller execution are separate costs. Runtime measurements vary with system load.
 
+## Noise trained run
+
+An additional LSTM trained with Gaussian sensor noise is saved in `results/noise_augmented_seed42/`. It selected epoch 36 and stopped at epoch 51. The noise standard deviations are 0.15 m/s² for acceleration X/Y and 0.03 rad/s for gyro Z, with fresh, overlapping-row-consistent noise each epoch. Episodes 1–3 supply training inputs, while targets, torque, normalization and clean episode-4 validation are preserved. The original clean-trained checkpoint remains available.
+
+```bash
+python3 -m models.lstm.train --noise-augmentation --output-dir models/lstm/results/my_noisy_run
+```
+
+The [noise-training comparison](../../results/model_comparison/noise_training_seed42/README.md) records the new model's accuracy on clean and corrupted inputs against the clean-trained LSTM, both MLPs and both EKFs. `--acc-noise-std`, `--gyro-noise-std` and `--noise-seed` control augmentation.
+
 ## EKF comparison
 
 The trainer accepts an optional physical-unit EKF prediction CSV
@@ -129,7 +141,9 @@ Use a new output directory to repeat this command. The run records the reference
 | LSTM | 0.000493434 | 0.000867637 | 0.000363441 | 0.000668295 |
 | Saved EKF with original torque timing | 0.001490541 | 0.000202097 | 0.001280482 | 0.000149839 |
 
-These scores use the same reference targets and timestamps. The saved EKF applies the current logged torque in its accelerometer correction. The LSTM uses `interval_torque`, the command applied during the interval ending at the measurement. The EKF's model and tuning come from the saved branch. A comparison with synchronized EKF inputs requires a new EKF run using the documented torque convention. [Preprocessing documentation](../../documentation/preprocessing.md)
+These historical scores use the same reference targets and timestamps. The saved EKF applies the current logged torque in its accelerometer correction. The LSTM uses `interval_torque`, the command applied during the interval ending at the measurement. The EKF's model and tuning come from the saved branch. [Preprocessing documentation](../../documentation/preprocessing.md)
+
+The [current MLP, LSTM and EKF comparison](../../results/model_comparison/current_baselines/README.md) uses the current EKF implementation with synchronized previous-command inputs, common episode-5 timestamps from 2.05 s and repeated sensor perturbations. Use that report for the current EKF ranking.
 
 The earlier EKF aggregate scores covered all five full episodes, including the initial 49 samples of each run. The table here restricts evaluation to episode 5 at the LSTM's endpoints.
 

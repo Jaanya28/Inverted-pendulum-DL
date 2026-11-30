@@ -1,0 +1,503 @@
+{
+  "created_at_utc": "2026-11-30T06:24:13.023374+00:00",
+  "dataset_sha256": "e77738c267a96ce251cd557367d55c34b2d0ef49259a644912dcf300c6fe00e2",
+  "episode": 5,
+  "score_start_s": 2.05,
+  "score_end_s": 30.0,
+  "noise_trials": 10,
+  "first_corruption_seed": 910,
+  "cases": [
+    {
+      "condition": "clean",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 911
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 912
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 913
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 914
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 915
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 916
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 917
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 918
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 919
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 911
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 912
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 913
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 914
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 915
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 916
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 917
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 918
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 919
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 911
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 912
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 913
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 914
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 915
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 916
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 917
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 918
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 919
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 910
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 911
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 912
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 913
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 914
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 915
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 916
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 917
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 918
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 919
+    },
+    {
+      "condition": "bias",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 911
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 912
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 913
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 914
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 915
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 916
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 917
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 918
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 919
+    },
+    {
+      "condition": "delay",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "rate50",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "rate25",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 911
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 912
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 913
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 914
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 915
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 916
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 917
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 918
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 919
+    },
+    {
+      "condition": "bias",
+      "scale": -3,
+      "seed": 910
+    },
+    {
+      "condition": "bias",
+      "scale": -2,
+      "seed": 910
+    },
+    {
+      "condition": "bias",
+      "scale": -1,
+      "seed": 910
+    },
+    {
+      "condition": "bias",
+      "scale": -0.5,
+      "seed": 910
+    },
+    {
+      "condition": "bias",
+      "scale": -0.25,
+      "seed": 910
+    },
+    {
+      "condition": "bias",
+      "scale": 0.25,
+      "seed": 910
+    },
+    {
+      "condition": "bias",
+      "scale": 0.5,
+      "seed": 910
+    },
+    {
+      "condition": "bias",
+      "scale": 2,
+      "seed": 910
+    },
+    {
+      "condition": "bias",
+      "scale": 3,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": -3,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": -2,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": -1,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": -0.5,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": -0.25,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": 0.25,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": 0.5,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": 2,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": 3,
+      "seed": 910
+    }
+  ],
+  "neural_checkpoints_sha256": {
+    "MLP": "79b045ced1ddb006048d79a9b1956b7149533e8c29820962530ed999a9628c77",
+    "LSTM": "36135f48c1be017ad00be8fa1a3db5aebc45308bd46cd2d02b917f3e7cfa35d8"
+  },
+  "ekf_config_sha256": "995cbb6e0d6f35b48a0a064e44a67ee110475f1e71a3cba8ec3b83d98c864018",
+  "ekf_configs": {
+    "EKF clean": {
+      "subset": "A",
+      "q_diag": [
+        1e-12,
+        1e-10
+      ],
+      "r_diag": [
+        4.145325493381914e-08,
+        4.406084758802769e-06,
+        1e-10
+      ],
+      "q_multiplier": 1.0,
+      "r_multiplier": 1.0,
+      "calibration": "clean",
+      "validation_mse": 1.7212407433517863e-10
+    },
+    "EKF noise-aware": {
+      "subset": "A",
+      "q_diag": [
+        1e-12,
+        1e-10
+      ],
+      "r_diag": [
+        4.599777130176895,
+        3.3225558713636203,
+        0.18258894510661802
+      ],
+      "q_multiplier": 1.0,
+      "r_multiplier": 100.0,
+      "calibration": "augmented",
+      "validation_mse": 1.942548579976954e-08
+    }
+  },
+  "physics": {
+    "mass": 0.5,
+    "sensor_radius": 0.55,
+    "cylinder_radius": 0.035,
+    "gravity": 9.81,
+    "dt": 0.01
+  },
+  "inertia_kg_m2": 0.15155625000000003,
+  "code_sha256": {
+    "analysis/compare_estimators.py": "bd4af5d2ecb4548cd125567123917a28c4c9a01c8137fceaa26692b42e5cb5a0",
+    "preprocess.py": "28efce8ecde073178bab5bb5a81dd7af97aa066414f67a7983584aba579a3128",
+    "ekf_model.py": "fbd1556a6dcc7d1fc552e798de57e6e71ccd154515c89fc0ef5cfa4e24b9ac63",
+    "gru_model.py": "7eba2376d807a0099757b252921e5bc53058358379ded6608992c71e9a5df056",
+    "models/inference.py": "29186b129e91d688ba7d7252de87a7c102264b7804823287e56962b5bbde024b",
+    "models/mlp/model.py": "b0c9e0127781d6bbe4dadd4dbb4162e2fdaaf7fc16e5e138aa03cf65a14a9b3e",
+    "models/lstm/model.py": "8bb6bdca1ef0229f7ad9a68b7032988245a680e420cabea7e6cffcb6a22b1e01"
+  },
+  "joint_score": "Mean squared angle/velocity error divided by training target variances",
+  "joint_target_scales": [
+    0.12199565023183823,
+    0.30764201283454895
+  ],
+  "neural_window_length": 50,
+  "ekf_history": "Streaming filter reset once at the beginning of the episode",
+  "availability": "EKF uses sensor_valid to skip stale/missing updates; neural checkpoints have four inputs without a validity flag",
+  "torque_alignment": "Previous command, prepare(lag=1), identical for all models",
+  "training": "Frozen checkpoints and existing validation-selected EKF configurations",
+  "software": {
+    "python": "3.12.4",
+    "torch": "2.10.0",
+    "numpy": "2.3.5",
+    "pandas": "3.0.2"
+  }
+}

@@ -10,6 +10,8 @@ The local implementation now includes GRU training and an EKF comparison:
 - [EKF versus GRU results](documentation/ekf_comparison.md)
 - [EKF equations and evaluation protocol](documentation/ekf_methodology.md)
 - [Reproducing the GRU experiments](documentation/gru_experiments.md)
+- [MLP, LSTM and EKF under sensor perturbations](results/model_comparison/current_baselines/README.md)
+- [Noise-trained MLP and LSTM results](results/model_comparison/noise_training_seed42/README.md)
 
 Run `python -m pytest -q` for the pipeline checks and `python compare_ekf_gru.py` to reproduce the EKF comparison against the saved GRU predictions. Results use the existing dataset; corrected-geometry and fresh-simulation validation remain pending. The scaffold guidance below predates these implementations.
 
@@ -21,7 +23,8 @@ Run `python -m pytest -q` for the pipeline checks and `python compare_ekf_gru.py
 Inverted-pendulum-DL/
 ├── analysis/                 # Data processing, metrics, and plotting
 ├── models/                   # Estimators grouped by model family
-│   └── lstm/                 # LSTM code, documentation, and saved runs
+│   ├── lstm/                 # LSTM code, documentation, and saved runs
+│   └── mlp/                  # MLP code, documentation, and saved runs
 ├── dataset/
 │   ├── raw/                  # Unmodified simulation/experimental exports
 │   ├── processed/            # Cleaned or transformed datasets
@@ -80,6 +83,16 @@ python3 -m models.lstm.train
 ```
 
 The [LSTM baseline documentation](models/lstm/README.md) records the model, training protocol, saved results, and optional matched-time EKF comparison.
+
+## MLP baseline
+
+Train the feedforward estimator on the prepared episode splits with
+
+```bash
+python3 -m models.mlp.train
+```
+
+The [MLP baseline documentation](models/mlp/README.md) records the architecture, first completed run, and comparison with the saved LSTM and EKF baselines.
 
 ## Reproducibility expectations
 

@@ -1,0 +1,85 @@
+condition,scale,corruption_seed,angle_winner,omega_winner,joint_winner
+clean,1.0,910,EKF clean,EKF clean,EKF clean
+acc_noise,1.0,910,EKF noise-aware,EKF noise-aware,EKF noise-aware
+acc_noise,1.0,911,EKF noise-aware,EKF clean,EKF noise-aware
+acc_noise,1.0,912,EKF clean,EKF clean,EKF clean
+acc_noise,1.0,913,EKF noise-aware,EKF noise-aware,EKF noise-aware
+acc_noise,1.0,914,EKF clean,EKF clean,EKF clean
+acc_noise,1.0,915,EKF noise-aware,EKF noise-aware,EKF noise-aware
+acc_noise,1.0,916,EKF noise-aware,EKF clean,EKF noise-aware
+acc_noise,1.0,917,EKF noise-aware,EKF clean,EKF noise-aware
+acc_noise,1.0,918,EKF clean,EKF clean,EKF clean
+acc_noise,1.0,919,EKF noise-aware,EKF noise-aware,EKF noise-aware
+gyro_noise,1.0,910,EKF noise-aware,LSTM,EKF noise-aware
+gyro_noise,1.0,911,EKF noise-aware,EKF noise-aware,EKF noise-aware
+gyro_noise,1.0,912,EKF noise-aware,EKF noise-aware,EKF noise-aware
+gyro_noise,1.0,913,LSTM,LSTM,LSTM
+gyro_noise,1.0,914,EKF noise-aware,EKF noise-aware,EKF noise-aware
+gyro_noise,1.0,915,EKF noise-aware,EKF noise-aware,EKF noise-aware
+gyro_noise,1.0,916,EKF noise-aware,EKF noise-aware,EKF noise-aware
+gyro_noise,1.0,917,EKF noise-aware,EKF noise-aware,EKF noise-aware
+gyro_noise,1.0,918,EKF noise-aware,EKF noise-aware,EKF noise-aware
+gyro_noise,1.0,919,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,1.0,910,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,1.0,911,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,1.0,912,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,1.0,913,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,1.0,914,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,1.0,915,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,1.0,916,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,1.0,917,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,1.0,918,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,1.0,919,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,3.0,910,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,3.0,911,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,3.0,912,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,3.0,913,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,3.0,914,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,3.0,915,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,3.0,916,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,3.0,917,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,3.0,918,EKF noise-aware,EKF noise-aware,EKF noise-aware
+noise,3.0,919,EKF noise-aware,EKF noise-aware,EKF noise-aware
+bias,1.0,910,EKF noise-aware,MLP,EKF noise-aware
+drift,1.0,910,EKF noise-aware,EKF clean,EKF clean
+dropout,1.0,910,EKF clean,EKF clean,EKF clean
+dropout,1.0,911,EKF clean,EKF clean,EKF clean
+dropout,1.0,912,EKF clean,EKF clean,EKF clean
+dropout,1.0,913,EKF clean,EKF clean,EKF clean
+dropout,1.0,914,EKF clean,EKF clean,EKF clean
+dropout,1.0,915,EKF clean,EKF clean,EKF clean
+dropout,1.0,916,EKF clean,EKF clean,EKF clean
+dropout,1.0,917,EKF clean,EKF clean,EKF clean
+dropout,1.0,918,EKF clean,EKF clean,EKF clean
+dropout,1.0,919,EKF clean,EKF clean,EKF clean
+delay,1.0,910,LSTM,LSTM,LSTM
+rate50,1.0,910,EKF clean,EKF clean,EKF clean
+rate25,1.0,910,EKF clean,EKF clean,EKF clean
+torque_noise,1.0,910,LSTM,LSTM,LSTM
+torque_noise,1.0,911,LSTM,EKF clean,LSTM
+torque_noise,1.0,912,LSTM,EKF clean,LSTM
+torque_noise,1.0,913,LSTM,EKF clean,LSTM
+torque_noise,1.0,914,LSTM,LSTM,LSTM
+torque_noise,1.0,915,LSTM,LSTM,LSTM
+torque_noise,1.0,916,LSTM,EKF clean,LSTM
+torque_noise,1.0,917,LSTM,EKF clean,LSTM
+torque_noise,1.0,918,LSTM,EKF clean,LSTM
+torque_noise,1.0,919,LSTM,EKF clean,LSTM
+bias,-3.0,910,EKF noise-aware,EKF clean,EKF noise-aware
+bias,-2.0,910,EKF noise-aware,EKF clean,EKF noise-aware
+bias,-1.0,910,EKF noise-aware,EKF clean,EKF noise-aware
+bias,-0.5,910,EKF noise-aware,MLP,EKF noise-aware
+bias,-0.25,910,EKF noise-aware,EKF clean,EKF clean
+bias,0.25,910,EKF noise-aware,MLP,EKF noise-aware
+bias,0.5,910,EKF noise-aware,MLP,EKF noise-aware
+bias,2.0,910,EKF noise-aware,EKF clean,MLP
+bias,3.0,910,MLP,EKF clean,MLP
+drift,-3.0,910,EKF noise-aware,EKF clean,EKF clean
+drift,-2.0,910,EKF noise-aware,EKF clean,EKF clean
+drift,-1.0,910,EKF noise-aware,EKF clean,EKF clean
+drift,-0.5,910,EKF noise-aware,EKF clean,EKF clean
+drift,-0.25,910,EKF noise-aware,EKF clean,EKF clean
+drift,0.25,910,EKF noise-aware,EKF clean,EKF clean
+drift,0.5,910,EKF noise-aware,MLP,EKF clean
+drift,2.0,910,EKF noise-aware,EKF clean,EKF clean
+drift,3.0,910,MLP,EKF clean,MLP

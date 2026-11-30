@@ -1,0 +1,146 @@
+{
+  "status": "complete",
+  "created_at_utc": "2026-11-30T06:41:36.029604+00:00",
+  "model_type": "MLP",
+  "config": {
+    "epochs": 100,
+    "patience": 15,
+    "batch_size": 256,
+    "hidden_size": 64,
+    "num_layers": 1,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "threads": 2,
+    "augmentation": {
+      "kind": "gaussian_sensor_noise",
+      "seed": 10042,
+      "physical_std": {
+        "acc_x": 0.15,
+        "acc_y": 0.15,
+        "gyro_z": 0.03,
+        "interval_torque": 0.0
+      },
+      "units": [
+        "m/s^2",
+        "m/s^2",
+        "rad/s",
+        "N m"
+      ],
+      "sampling": "One noise value per source row and feature, resampled every epoch",
+      "rng": "numpy.default_rng(SeedSequence([noise_seed, zero_based_epoch]))",
+      "scope": "Training episodes only; validation and final baseline evaluation stay clean",
+      "targets": "Unchanged physical-unit reference states"
+    }
+  },
+  "provenance": {
+    "raw_source_sha256": "e77738c267a96ce251cd557367d55c34b2d0ef49259a644912dcf300c6fe00e2",
+    "prepared_artifact_sha256": {
+      "train.csv": "db1cf15862ae6b6b2a6ddc0ad35dc2e4b4038c2aa86239fccd3e8b2a40f27c91",
+      "train.npz": "534efaafda4ba9e5857443d2074e5c09cb9934dd0c859b346caba55be1e97db2",
+      "validation.csv": "1b1eae45b87da04db37ff64a6a5827bedd58213e6ae9558ffc2bf3c68009b427",
+      "validation.npz": "d1c49702920edad1a2430ee81005c77ad41067b9b88da3b3a7b1275352a4a262",
+      "test.csv": "3972359e843506c27b1d220a8de66f2a927eec4e84ad71a83fd9812e9ba4547c",
+      "test.npz": "bc2bde552dad913fb8a65297b19b7e518ef29dd152cd90904decd92bf2452dae",
+      "normalization_parameters.json": "58c13ffe8d50ff521e08af152fc2044b4f76e1920048ef1a1ae522e1baf53170"
+    },
+    "training_script_sha256": "74d69ed00379de6bde0c4c1c3039580a902b4759c880ef22f138d5f2de33e381",
+    "shared_training_script_sha256": "6f2c5e4bd0b2f917c6b41572bca2196d4031cebcb51ff885f07d9886d50425b4",
+    "model_script_sha256": "b0c9e0127781d6bbe4dadd4dbb4162e2fdaaf7fc16e5e138aa03cf65a14a9b3e",
+    "inference_script_sha256": "29186b129e91d688ba7d7252de87a7c102264b7804823287e56962b5bbde024b",
+    "noise_script_sha256": "1e80f1e5cd91317636a53b750a0d36b6c7afcb4dbab97264a6f08c197c4348cd",
+    "model_dependency_sha256": {
+      "gru_model.py": "7eba2376d807a0099757b252921e5bc53058358379ded6608992c71e9a5df056"
+    },
+    "git_commit": "3da08451a4434736a175bbb3070b346ada7377f3"
+  },
+  "software": {
+    "python": "3.12.4",
+    "torch": "2.10.0",
+    "numpy": "2.3.5",
+    "pandas": "3.0.2"
+  },
+  "device": "cpu",
+  "split_episodes": {
+    "train": [
+      1,
+      2,
+      3
+    ],
+    "validation": [
+      4
+    ],
+    "test": [
+      5
+    ]
+  },
+  "loss": "MSE divided by training target population variances, equal weight per state",
+  "optimizer": {
+    "name": "Adam",
+    "weight_decay": 1e-05,
+    "gradient_clip_norm": 1.0
+  },
+  "window_length": 50,
+  "feature_names": [
+    "acc_x",
+    "acc_y",
+    "gyro_z",
+    "interval_torque"
+  ],
+  "target_names": [
+    "true_theta",
+    "true_omega"
+  ],
+  "best_epoch": 99,
+  "epochs_completed": 100,
+  "early_stopped": false,
+  "metrics": [
+    {
+      "model": "MLP",
+      "split": "train",
+      "samples": 8851,
+      "theta_rmse_rad": 0.022203427697369563,
+      "omega_rmse_rad_s": 0.005374002575469707,
+      "theta_mae_rad": 0.018326056922032194,
+      "omega_mae_rad_s": 0.004253314029943349
+    },
+    {
+      "model": "MLP",
+      "split": "validation",
+      "samples": 2950,
+      "theta_rmse_rad": 0.02189410342582286,
+      "omega_rmse_rad_s": 0.005335235932456062,
+      "theta_mae_rad": 0.01806508259615937,
+      "omega_mae_rad_s": 0.0041806792753482985
+    },
+    {
+      "model": "MLP",
+      "split": "test",
+      "samples": 2951,
+      "theta_rmse_rad": 0.02218465852003043,
+      "omega_rmse_rad_s": 0.0053782530690297415,
+      "theta_mae_rad": 0.01830234131757943,
+      "omega_mae_rad_s": 0.004279211211380745
+    }
+  ],
+  "sample_counts": {
+    "train": 8851,
+    "validation": 2950,
+    "test": 2951
+  },
+  "trainable_parameters": 450,
+  "cpu_single_window_forward_ms": 0.01659770499827573,
+  "timing_repeats": 200,
+  "timing_scope": "Forward pass on one already normalized window, after 10 warm-ups",
+  "test_direct_gyro_omega_rmse_rad_s": 0.0,
+  "elapsed_seconds": 18.34990904099959,
+  "evaluation_inputs": "Clean train, validation and test inputs; noise is applied only inside training batches",
+  "output_sha256": {
+    "model.pt": "22ef895296828333f8f4f6a5151c7c16fde31615e532a5d605a702f1fcbccb95",
+    "history.csv": "e8d0eca841d39309e755213d267a3bc7ac91f4438f9e9fde4bc4c660a99dbd45",
+    "metrics.csv": "17ce96c1e83a79498d92448f3a646c1c1fb5e78aa7e4953bb78e164474179571",
+    "predictions.csv": "00cfa9a3d53c030ea386fce93cab05a0e9aa9dcaf16fc6e09acc826bacd08797",
+    "learning_curve.png": "a268349397909e11ae8066005853fe443cd63b6672512af700b863de0dd3a8d3",
+    "test_predictions.png": "4377086921f24dc4f52f5d275faf35bbe1313730090d6a197acba443882bd681",
+    "augmentation.json": "653cfad77641e3efdcb1e6ee807f687424af70a1a4211408ad737627ded895a6"
+  }
+}

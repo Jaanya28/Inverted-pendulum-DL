@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "cases": 84,
+  "metric_rows": 336,
+  "failures": 0,
+  "elapsed_seconds": 38.60139837499992,
+  "artifact_sha256": {
+    "protocol.json": "985fcd116138839f663368fdbf89d32c767ae3555321b1463522c68ec7275fc7",
+    "metrics.csv": "94cd01fe10284596284f0c4e9980ca0786ad193f39017d4b09054d37062333e1",
+    "summary.csv": "20b60df5c53cc799abce7f5dd0e32082c0fae770d87e1c6c7ebb5608c0367b76",
+    "trial_winners.csv": "06ef7d35afc7e2c1ca0015373699423e5201b563551a61c4b376c9b343ab2f34",
+    "condition_comparison.png": "01200508bf0e016755b69079b340968e7dc5efbdc099bdf19408f857fe26cf1e",
+    "bias_drift_sweep.png": "726ba7e8c65039c4af2ca89ab5672b5d43bdaa1aa94e15012b5853194bd25b45"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "cases": 84,
+  "models": 6,
+  "metric_rows": 504,
+  "failures": 0,
+  "elapsed_seconds": 11.95289720799974,
+  "artifact_sha256": {
+    "protocol.json": "d026f136096eb8ee68424ce2c8465bed4d1e8323281fd4717c3a23e5bfeae747",
+    "metrics.csv": "452063fa9686ef58533dfff190e81bd778eb2824775f9fda7504e31d6fdac22b",
+    "summary.csv": "505dc819dbf72de8e195d38634864907ec715a646251628635187c8e0cfe70b1",
+    "trial_winners.csv": "b451025e56aceb17c5bc4181a6522f253cdd7ad87692e9a869848994e43da8d1",
+    "training_effect.csv": "d0ea974a82dc2cfe37a19a0278f1bdfbcfd82e0611369f799f69430c58e3d778",
+    "representative_predictions.csv": "1f6c0167346197f32ac2902a2209bad80c9be13a21863cf28f3c649ef46b1361",
+    "noise_training_comparison.png": "aac48311e01c1c26f5b3a61eb1aaccc64f438eb698623538b855e5e97896deca"
+  }
+}

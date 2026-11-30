@@ -2,9 +2,10 @@
 
 from pathlib import Path
 
-import numpy as np
 import torch
 from torch import nn
+
+from models.inference import normalize_windows, predict_windows
 
 
 class LSTMEstimator(nn.Module):
@@ -35,35 +36,12 @@ class LSTMEstimator(nn.Module):
         return standardized * self.target_std + self.target_mean
 
 
-@torch.inference_mode()
-def predict_windows(model, windows, batch_size=256):
-    """Return physical-unit predictions for already normalized windows on CPU."""
-    if batch_size < 1:
-        raise ValueError("Batch size must be positive")
-    inputs = torch.as_tensor(np.asarray(windows, dtype=np.float32))
-    if len(inputs) == 0 or not torch.isfinite(inputs).all():
-        raise ValueError("Input windows must be nonempty and finite")
-    model.eval()
-    return torch.cat([model(batch) for batch in inputs.split(batch_size)]).numpy().astype(np.float64)
-
-
 def load_estimator(checkpoint_path: Path):
     """Load a self-contained CPU checkpoint with its feature normalization."""
     checkpoint = torch.load(checkpoint_path, map_location="cpu", weights_only=True)
-    if checkpoint.get("schema_version") != 1:
+    if checkpoint.get("schema_version") != 1 or checkpoint.get("model_type", "LSTM") != "LSTM":
         raise ValueError("Unsupported LSTM checkpoint schema")
     model = LSTMEstimator(**checkpoint["model_config"])
     model.load_state_dict(checkpoint["state_dict"])
     model.eval()
     return model, checkpoint
-
-
-def normalize_windows(physical_windows, normalization):
-    """Transform physical inputs in the saved feature order using training stats."""
-    values = np.asarray(physical_windows, dtype=np.float64)
-    features = normalization["feature_names"]
-    if values.ndim != 3 or values.shape[-1] != len(features) or not np.isfinite(values).all():
-        raise ValueError("Physical input windows have invalid shape or nonfinite values")
-    means = np.array([normalization["statistics"][name]["mean"] for name in features])
-    scales = np.array([normalization["statistics"][name]["std"] for name in features])
-    return ((values - means) / scales).astype(np.float32)

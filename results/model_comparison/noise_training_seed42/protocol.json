@@ -1,0 +1,470 @@
+{
+  "created_at_utc": "2026-11-30T06:43:16.964658+00:00",
+  "base_protocol_sha256": "985fcd116138839f663368fdbf89d32c767ae3555321b1463522c68ec7275fc7",
+  "base_metrics_sha256": "94cd01fe10284596284f0c4e9980ca0786ad193f39017d4b09054d37062333e1",
+  "dataset_sha256": "e77738c267a96ce251cd557367d55c34b2d0ef49259a644912dcf300c6fe00e2",
+  "cases": [
+    {
+      "condition": "clean",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 911
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 912
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 913
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 914
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 915
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 916
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 917
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 918
+    },
+    {
+      "condition": "acc_noise",
+      "scale": 1,
+      "seed": 919
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 911
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 912
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 913
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 914
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 915
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 916
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 917
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 918
+    },
+    {
+      "condition": "gyro_noise",
+      "scale": 1,
+      "seed": 919
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 911
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 912
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 913
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 914
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 915
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 916
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 917
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 918
+    },
+    {
+      "condition": "noise",
+      "scale": 1,
+      "seed": 919
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 910
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 911
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 912
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 913
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 914
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 915
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 916
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 917
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 918
+    },
+    {
+      "condition": "noise",
+      "scale": 3,
+      "seed": 919
+    },
+    {
+      "condition": "bias",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 911
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 912
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 913
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 914
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 915
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 916
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 917
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 918
+    },
+    {
+      "condition": "dropout",
+      "scale": 1,
+      "seed": 919
+    },
+    {
+      "condition": "delay",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "rate50",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "rate25",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 910
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 911
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 912
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 913
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 914
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 915
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 916
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 917
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 918
+    },
+    {
+      "condition": "torque_noise",
+      "scale": 1,
+      "seed": 919
+    },
+    {
+      "condition": "bias",
+      "scale": -3,
+      "seed": 910
+    },
+    {
+      "condition": "bias",
+      "scale": -2,
+      "seed": 910
+    },
+    {
+      "condition": "bias",
+      "scale": -1,
+      "seed": 910
+    },
+    {
+      "condition": "bias",
+      "scale": -0.5,
+      "seed": 910
+    },
+    {
+      "condition": "bias",
+      "scale": -0.25,
+      "seed": 910
+    },
+    {
+      "condition": "bias",
+      "scale": 0.25,
+      "seed": 910
+    },
+    {
+      "condition": "bias",
+      "scale": 0.5,
+      "seed": 910
+    },
+    {
+      "condition": "bias",
+      "scale": 2,
+      "seed": 910
+    },
+    {
+      "condition": "bias",
+      "scale": 3,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": -3,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": -2,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": -1,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": -0.5,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": -0.25,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": 0.25,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": 0.5,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": 2,
+      "seed": 910
+    },
+    {
+      "condition": "drift",
+      "scale": 3,
+      "seed": 910
+    }
+  ],
+  "score_start_s": 2.05,
+  "score_end_s": 30.0,
+  "joint_target_scales": [
+    0.12199565023183823,
+    0.30764201283454895
+  ],
+  "noise_checkpoint_sha256": {
+    "MLP noise-trained": "22ef895296828333f8f4f6a5151c7c16fde31615e532a5d605a702f1fcbccb95",
+    "LSTM noise-trained": "bfc57288338a5525f333afa4f8193854718d984c776a3e332ae900c4c57a61e8"
+  },
+  "training_run_sha256": {
+    "MLP noise-trained": "2eb3f404fa07060d51cad8341b7c84442d3cafe0652305a2fd44db99adb5f58b",
+    "LSTM noise-trained": "8412826f71c3858e10b814e19764798d137d355b48d5c7ae92ca2204b26975b4"
+  },
+  "augmentation": {
+    "kind": "gaussian_sensor_noise",
+    "seed": 10042,
+    "physical_std": {
+      "acc_x": 0.15,
+      "acc_y": 0.15,
+      "gyro_z": 0.03,
+      "interval_torque": 0.0
+    },
+    "units": [
+      "m/s^2",
+      "m/s^2",
+      "rad/s",
+      "N m"
+    ],
+    "sampling": "One noise value per source row and feature, resampled every epoch",
+    "rng": "numpy.default_rng(SeedSequence([noise_seed, zero_based_epoch]))",
+    "scope": "Training episodes only; validation and final baseline evaluation stay clean",
+    "targets": "Unchanged physical-unit reference states"
+  },
+  "code_sha256": {
+    "analysis/compare_noise_training.py": "c95e6d9d7e376ded03f2db9b474659f61f7828b8bf9c7130633b84240d9eda7e",
+    "analysis/compare_estimators.py": "bd4af5d2ecb4548cd125567123917a28c4c9a01c8137fceaa26692b42e5cb5a0",
+    "models/noise.py": "1e80f1e5cd91317636a53b750a0d36b6c7afcb4dbab97264a6f08c197c4348cd"
+  },
+  "baseline_reuse": "Unchanged clean neural checkpoints and EKF scores from the hash-verified paired benchmark",
+  "selection": "Frozen seed-42 checkpoints selected on clean validation episode 4, before noisy test evaluation",
+  "limits": "One physical trajectory; repeated synthetic corruption seeds; EKFs alone receive a sensor-validity mask; EKF augmentation calibration includes bias/dropout whereas neural augmentation here is Gaussian noise only"
+}

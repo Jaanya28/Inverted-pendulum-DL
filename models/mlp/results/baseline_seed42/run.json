@@ -1,0 +1,155 @@
+{
+  "status": "complete",
+  "created_at_utc": "2026-11-30T06:04:41.794131+00:00",
+  "model_type": "MLP",
+  "config": {
+    "epochs": 100,
+    "patience": 15,
+    "batch_size": 256,
+    "hidden_size": 64,
+    "num_layers": 1,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "threads": 2
+  },
+  "provenance": {
+    "raw_source_sha256": "e77738c267a96ce251cd557367d55c34b2d0ef49259a644912dcf300c6fe00e2",
+    "prepared_artifact_sha256": {
+      "train.csv": "db1cf15862ae6b6b2a6ddc0ad35dc2e4b4038c2aa86239fccd3e8b2a40f27c91",
+      "train.npz": "534efaafda4ba9e5857443d2074e5c09cb9934dd0c859b346caba55be1e97db2",
+      "validation.csv": "1b1eae45b87da04db37ff64a6a5827bedd58213e6ae9558ffc2bf3c68009b427",
+      "validation.npz": "d1c49702920edad1a2430ee81005c77ad41067b9b88da3b3a7b1275352a4a262",
+      "test.csv": "3972359e843506c27b1d220a8de66f2a927eec4e84ad71a83fd9812e9ba4547c",
+      "test.npz": "bc2bde552dad913fb8a65297b19b7e518ef29dd152cd90904decd92bf2452dae",
+      "normalization_parameters.json": "58c13ffe8d50ff521e08af152fc2044b4f76e1920048ef1a1ae522e1baf53170"
+    },
+    "training_script_sha256": "74d69ed00379de6bde0c4c1c3039580a902b4759c880ef22f138d5f2de33e381",
+    "shared_training_script_sha256": "62d7c2886952b04e408ca6372ca9a6eacef3c7eb596e4ea405f5c36288af4bf6",
+    "model_script_sha256": "b0c9e0127781d6bbe4dadd4dbb4162e2fdaaf7fc16e5e138aa03cf65a14a9b3e",
+    "inference_script_sha256": "29186b129e91d688ba7d7252de87a7c102264b7804823287e56962b5bbde024b",
+    "model_dependency_sha256": {
+      "gru_model.py": "7eba2376d807a0099757b252921e5bc53058358379ded6608992c71e9a5df056"
+    },
+    "git_commit": "3da08451a4434736a175bbb3070b346ada7377f3"
+  },
+  "software": {
+    "python": "3.12.4",
+    "torch": "2.10.0",
+    "numpy": "2.3.5",
+    "pandas": "3.0.2"
+  },
+  "device": "cpu",
+  "split_episodes": {
+    "train": [
+      1,
+      2,
+      3
+    ],
+    "validation": [
+      4
+    ],
+    "test": [
+      5
+    ]
+  },
+  "loss": "MSE divided by training target population variances, equal weight per state",
+  "optimizer": {
+    "name": "Adam",
+    "weight_decay": 1e-05,
+    "gradient_clip_norm": 1.0
+  },
+  "window_length": 50,
+  "feature_names": [
+    "acc_x",
+    "acc_y",
+    "gyro_z",
+    "interval_torque"
+  ],
+  "target_names": [
+    "true_theta",
+    "true_omega"
+  ],
+  "ekf_reference": {
+    "path": "/Users/naisha/Desktop/Plaksha/Sem 5/DL/Inverted-pendulum-DL/results/temp/ekf_d9d1002_original_timing.csv",
+    "sha256": "c21d2c946b3511f6e80e81bee3e907ec84c7149b3b96a6dcc5309b1e04a6b806",
+    "label": "EKF saved (original torque timing)"
+  },
+  "best_epoch": 100,
+  "epochs_completed": 100,
+  "early_stopped": false,
+  "metrics": [
+    {
+      "model": "MLP",
+      "split": "train",
+      "samples": 8851,
+      "theta_rmse_rad": 0.012409476793229807,
+      "omega_rmse_rad_s": 0.0028537529329944406,
+      "theta_mae_rad": 0.008317891343379617,
+      "omega_mae_rad_s": 0.002212647287129195
+    },
+    {
+      "model": "EKF saved (original torque timing)",
+      "split": "train",
+      "samples": 8851,
+      "theta_rmse_rad": 0.0014898617919263616,
+      "omega_rmse_rad_s": 0.0001899144752561314,
+      "theta_mae_rad": 0.0012835275667269182,
+      "omega_mae_rad_s": 0.00014202111507174303
+    },
+    {
+      "model": "MLP",
+      "split": "validation",
+      "samples": 2950,
+      "theta_rmse_rad": 0.012376418070370846,
+      "omega_rmse_rad_s": 0.002879542115855242,
+      "theta_mae_rad": 0.008307771620591731,
+      "omega_mae_rad_s": 0.002237650416462352
+    },
+    {
+      "model": "EKF saved (original torque timing)",
+      "split": "validation",
+      "samples": 2950,
+      "theta_rmse_rad": 0.0014613432442790292,
+      "omega_rmse_rad_s": 0.00017786512962582858,
+      "theta_mae_rad": 0.001256616472305084,
+      "omega_mae_rad_s": 0.0001354071887457624
+    },
+    {
+      "model": "MLP",
+      "split": "test",
+      "samples": 2951,
+      "theta_rmse_rad": 0.011962485498970587,
+      "omega_rmse_rad_s": 0.002876399147925971,
+      "theta_mae_rad": 0.00796438161127783,
+      "omega_mae_rad_s": 0.0022212832701263025
+    },
+    {
+      "model": "EKF saved (original torque timing)",
+      "split": "test",
+      "samples": 2951,
+      "theta_rmse_rad": 0.0014905414663524009,
+      "omega_rmse_rad_s": 0.00020209744877335882,
+      "theta_mae_rad": 0.0012804820459166384,
+      "omega_mae_rad_s": 0.00014983864049474718
+    }
+  ],
+  "sample_counts": {
+    "train": 8851,
+    "validation": 2950,
+    "test": 2951
+  },
+  "trainable_parameters": 450,
+  "cpu_single_window_forward_ms": 0.013244374999885622,
+  "timing_repeats": 200,
+  "timing_scope": "Forward pass on one already normalized window, after 10 warm-ups",
+  "test_direct_gyro_omega_rmse_rad_s": 0.0,
+  "elapsed_seconds": 14.446255374999964,
+  "output_sha256": {
+    "model.pt": "79b045ced1ddb006048d79a9b1956b7149533e8c29820962530ed999a9628c77",
+    "history.csv": "fb117c22982846a34a2441dedd4b7d4cc62fc4b099cc4cc9fefa9d09a0fa1cde",
+    "metrics.csv": "63e7eb6fc78a99da10b118e8b9041643e536ff1988ce21aa834e4fbfb1f46beb",
+    "predictions.csv": "b330632b187fbe0229d57fee473cf58825795401484b3b6fc9b23efbf7272ae8",
+    "learning_curve.png": "e9caadaf0faca723fdddf2432af50e321e0afca6f0dc141eba10649426cc688c",
+    "test_predictions.png": "560aca52e057b76fe2cc0b89f03f62dc30fe142efe5da14085bdaf8f77416fbb"
+  }
+}
