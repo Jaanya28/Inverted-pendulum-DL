@@ -20,6 +20,8 @@ Run `python -m pytest -q` for the pipeline checks and `python compare_ekf_gru.py
 ```text
 Inverted-pendulum-DL/
 ├── analysis/                 # Data processing, metrics, and plotting
+├── models/                   # Estimators grouped by model family
+│   └── lstm/                 # LSTM code, documentation, and saved runs
 ├── dataset/
 │   ├── raw/                  # Unmodified simulation/experimental exports
 │   ├── processed/            # Cleaned or transformed datasets
@@ -68,6 +70,16 @@ py -m venv .venv
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
+
+## LSTM baseline
+
+Train and evaluate the LSTM on the prepared episode splits with
+
+```bash
+python3 -m models.lstm.train
+```
+
+The [LSTM baseline documentation](models/lstm/README.md) records the model, training protocol, saved results, and optional matched-time EKF comparison.
 
 ## Reproducibility expectations
 

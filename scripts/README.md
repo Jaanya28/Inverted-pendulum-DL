@@ -9,3 +9,11 @@ python3 scripts/preprocessing.py
 ```
 
 See [preprocessing documentation](../documentation/preprocessing.md) for the schema, inspection findings, settings, and estimator usage.
+
+The LSTM implementation and training entry point are in `models/lstm/`. Training selects a checkpoint using episode 4 and evaluates episode 5. Run
+
+```bash
+python3 -m models.lstm.train
+```
+
+Each run saves weights, metrics, predictions, learning curves and provenance under `models/lstm/results/`. `--ekf-predictions` accepts an existing EKF CSV for evaluation at matching episode/timestamp pairs. See [LSTM baseline documentation](../models/lstm/README.md) for the completed baseline, comparison conditions, and checkpoint inference.

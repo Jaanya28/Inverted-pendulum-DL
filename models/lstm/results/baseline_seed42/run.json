@@ -1,0 +1,149 @@
+{
+  "status": "complete",
+  "created_at_utc": "2026-11-30T05:17:46.248817+00:00",
+  "config": {
+    "epochs": 100,
+    "patience": 15,
+    "batch_size": 256,
+    "hidden_size": 64,
+    "num_layers": 1,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "threads": 2
+  },
+  "provenance": {
+    "raw_source_sha256": "e77738c267a96ce251cd557367d55c34b2d0ef49259a644912dcf300c6fe00e2",
+    "prepared_artifact_sha256": {
+      "train.csv": "db1cf15862ae6b6b2a6ddc0ad35dc2e4b4038c2aa86239fccd3e8b2a40f27c91",
+      "train.npz": "534efaafda4ba9e5857443d2074e5c09cb9934dd0c859b346caba55be1e97db2",
+      "validation.csv": "1b1eae45b87da04db37ff64a6a5827bedd58213e6ae9558ffc2bf3c68009b427",
+      "validation.npz": "d1c49702920edad1a2430ee81005c77ad41067b9b88da3b3a7b1275352a4a262",
+      "test.csv": "3972359e843506c27b1d220a8de66f2a927eec4e84ad71a83fd9812e9ba4547c",
+      "test.npz": "bc2bde552dad913fb8a65297b19b7e518ef29dd152cd90904decd92bf2452dae",
+      "normalization_parameters.json": "58c13ffe8d50ff521e08af152fc2044b4f76e1920048ef1a1ae522e1baf53170"
+    },
+    "training_script_sha256": "5340f99888e7258b3bec09d5b36290f8615eefb8d5be231b8e2a5ccf8dccc89a",
+    "model_script_sha256": "3771d952fef6f16c8f385b73089a44edac0cbe7e0646039a4eae08b0bde90419",
+    "git_commit": "f6bdce64d505870793d9d41c99e6250ea1860e51"
+  },
+  "software": {
+    "python": "3.12.4",
+    "torch": "2.10.0",
+    "numpy": "2.3.5",
+    "pandas": "3.0.2"
+  },
+  "device": "cpu",
+  "split_episodes": {
+    "train": [
+      1,
+      2,
+      3
+    ],
+    "validation": [
+      4
+    ],
+    "test": [
+      5
+    ]
+  },
+  "loss": "MSE divided by training target population variances, equal weight per state",
+  "optimizer": {
+    "name": "Adam",
+    "weight_decay": 1e-05,
+    "gradient_clip_norm": 1.0
+  },
+  "window_length": 50,
+  "feature_names": [
+    "acc_x",
+    "acc_y",
+    "gyro_z",
+    "interval_torque"
+  ],
+  "target_names": [
+    "true_theta",
+    "true_omega"
+  ],
+  "ekf_reference": {
+    "path": "/Users/naisha/Desktop/Plaksha/Sem 5/DL/Inverted-pendulum-DL/results/temp/ekf_d9d1002_original_timing.csv",
+    "sha256": "c21d2c946b3511f6e80e81bee3e907ec84c7149b3b96a6dcc5309b1e04a6b806",
+    "label": "EKF saved (original torque timing)"
+  },
+  "best_epoch": 82,
+  "epochs_completed": 97,
+  "early_stopped": true,
+  "metrics": [
+    {
+      "model": "LSTM",
+      "split": "train",
+      "samples": 8851,
+      "theta_rmse_rad": 0.00045519218353828373,
+      "omega_rmse_rad_s": 0.0009171612720729402,
+      "theta_mae_rad": 0.00035495393801038966,
+      "omega_mae_rad_s": 0.000708961304425505
+    },
+    {
+      "model": "EKF saved (original torque timing)",
+      "split": "train",
+      "samples": 8851,
+      "theta_rmse_rad": 0.0014898617919263616,
+      "omega_rmse_rad_s": 0.0001899144752561314,
+      "theta_mae_rad": 0.0012835275667269182,
+      "omega_mae_rad_s": 0.00014202111507174303
+    },
+    {
+      "model": "LSTM",
+      "split": "validation",
+      "samples": 2950,
+      "theta_rmse_rad": 0.00042278735453666493,
+      "omega_rmse_rad_s": 0.0009136186778902855,
+      "theta_mae_rad": 0.00033555870067718144,
+      "omega_mae_rad_s": 0.0007173736768353351
+    },
+    {
+      "model": "EKF saved (original torque timing)",
+      "split": "validation",
+      "samples": 2950,
+      "theta_rmse_rad": 0.0014613432442790292,
+      "omega_rmse_rad_s": 0.00017786512962582858,
+      "theta_mae_rad": 0.001256616472305084,
+      "omega_mae_rad_s": 0.0001354071887457624
+    },
+    {
+      "model": "LSTM",
+      "split": "test",
+      "samples": 2951,
+      "theta_rmse_rad": 0.0004934343221848132,
+      "omega_rmse_rad_s": 0.0008676368247094834,
+      "theta_mae_rad": 0.0003634406223261293,
+      "omega_mae_rad_s": 0.0006682947422406716
+    },
+    {
+      "model": "EKF saved (original torque timing)",
+      "split": "test",
+      "samples": 2951,
+      "theta_rmse_rad": 0.0014905414663524009,
+      "omega_rmse_rad_s": 0.00020209744877335882,
+      "theta_mae_rad": 0.0012804820459166384,
+      "omega_mae_rad_s": 0.00014983864049474718
+    }
+  ],
+  "sample_counts": {
+    "train": 8851,
+    "validation": 2950,
+    "test": 2951
+  },
+  "trainable_parameters": 18050,
+  "cpu_single_window_forward_ms": 0.31628103999992163,
+  "timing_repeats": 200,
+  "timing_scope": "Forward pass on one already normalized window, after 10 warm-ups",
+  "test_direct_gyro_omega_rmse_rad_s": 0.0,
+  "elapsed_seconds": 94.38793712500001,
+  "output_sha256": {
+    "model.pt": "36135f48c1be017ad00be8fa1a3db5aebc45308bd46cd2d02b917f3e7cfa35d8",
+    "history.csv": "f8ed9d495320e9f16d8c6e5dea613c363bea016bb4c698d5d51469c438420141",
+    "metrics.csv": "fc657406775a191f13aea99f11fbb887ba07004888c3a03267733e6149bfe9e3",
+    "predictions.csv": "1ddc6e8e21baa6e8aa1e13cc199d04535867a2ed7af319788b06293b83b4e006",
+    "learning_curve.png": "33eb21a64d0a19ba2b73f36bdb9f4b271f582d184c1e2c068e2b5f298e1f1daf",
+    "test_predictions.png": "a0f851c6894f3575f7db0d1b0cbe6f68df962675bd5ebe2892986b5398616f18"
+  }
+}
