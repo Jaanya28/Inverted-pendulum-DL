@@ -17,3 +17,12 @@ python3 -m models.lstm.train
 ```
 
 Each run saves weights, metrics, predictions, learning curves and provenance under `models/lstm/results/`. `--ekf-predictions` accepts an existing EKF CSV for evaluation at matching episode/timestamp pairs. See [LSTM baseline documentation](../models/lstm/README.md) for the completed baseline, comparison conditions, and checkpoint inference.
+
+The vanilla RNN uses the same prepared windows, splits and training defaults:
+
+```bash
+python3 -m models.rnn.train
+python3 -m models.rnn.compare_lstm
+```
+
+The comparison command defaults to the committed seed-42 baselines. Supply a new `--output-dir` when reproducing a comparison, because existing results are never overwritten. See [RNN documentation](../models/rnn/README.md) for results and limitations.

@@ -1,0 +1,55 @@
+{
+  "margin": 0.15,
+  "hold": 1,
+  "validation_objective": 0.0038757406575412818,
+  "best_fixed": "LSTM",
+  "search": [
+    {
+      "margin": 0.0,
+      "hold": 1,
+      "validation_objective": 0.003995879000300315
+    },
+    {
+      "margin": 0.0,
+      "hold": 10,
+      "validation_objective": 0.004168953537468884
+    },
+    {
+      "margin": 0.0,
+      "hold": 25,
+      "validation_objective": 0.004449925918939094
+    },
+    {
+      "margin": 0.05,
+      "hold": 1,
+      "validation_objective": 0.003966538004152246
+    },
+    {
+      "margin": 0.05,
+      "hold": 10,
+      "validation_objective": 0.004030931113490502
+    },
+    {
+      "margin": 0.05,
+      "hold": 25,
+      "validation_objective": 0.00416845942211255
+    },
+    {
+      "margin": 0.15,
+      "hold": 1,
+      "validation_objective": 0.0038757406575412818
+    },
+    {
+      "margin": 0.15,
+      "hold": 10,
+      "validation_objective": 0.0038964996147185273
+    },
+    {
+      "margin": 0.15,
+      "hold": 25,
+      "validation_objective": 0.003932848638543646
+    }
+  ],
+  "parameters": 1509,
+  "switch_penalty": 0.001
+}

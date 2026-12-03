@@ -1,0 +1,9 @@
+subset,selector_training,condition,joint_error_change_percent
+A,clean,clean,3044086.881037661
+A,clean,noise,58.32398796048002
+A,mixed,clean,3037338.9424586683
+A,mixed,noise,57.67716001466789
+B,clean,clean,2765.85901607945
+B,clean,noise,-1.826810117302602
+B,mixed,clean,75.85030061869351
+B,mixed,noise,23.913737115889198

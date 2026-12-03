@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "source_sha256": "e77738c267a96ce251cd557367d55c34b2d0ef49259a644912dcf300c6fe00e2",
+  "epochs": 100,
+  "seed": 42,
+  "trials": 3,
+  "individual_split": {
+    "train": [
+      1,
+      2,
+      3
+    ],
+    "validation": [
+      4
+    ],
+    "test": [
+      5
+    ]
+  },
+  "selector_split": {
+    "expert_train": [
+      1,
+      2
+    ],
+    "selector_train": [
+      3
+    ],
+    "selector_validation": [
+      4
+    ],
+    "test": [
+      5
+    ]
+  },
+  "selector_expert_training": "Fixed-budget Gaussian augmentation; no early stopping or tuning on episodes 3\u20135",
+  "subsets": {
+    "A": [
+      "acc_x",
+      "acc_y",
+      "gyro_z",
+      "torque"
+    ],
+    "B": [
+      "acc_x",
+      "acc_y",
+      "torque"
+    ]
+  },
+  "window": 50,
+  "selector_history": 7,
+  "noise": {
+    "acc_std": 0.15,
+    "gyro_std": 0.03
+  },
+  "candidate_order": [
+    "RNN",
+    "GRU",
+    "LSTM",
+    "MLP",
+    "EKF"
+  ],
+  "limitations": [
+    "Previously examined episode 5; exploratory, not a fresh blinded test.",
+    "One training seed; noise repetitions do not provide independent physical trajectories.",
+    "Surrogate geometry and episode-1 provenance limitations persist.",
+    "Gaussian noise only; no claim about real hardware, bias, dropout or closed-loop stability."
+  ],
+  "python": "3.13.5",
+  "torch": "2.15.0"
+}

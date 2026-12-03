@@ -1,0 +1,32 @@
+{
+  "case": "A_mixed/test_noise_30000",
+  "choice_match_fraction": 0.21494057724957555,
+  "examples": [
+    {
+      "example": "successful_choice",
+      "timestamp": 22.47,
+      "selected": "GRU",
+      "actual_best": "GRU",
+      "combined_errors": {
+        "RNN": 0.006569931238407826,
+        "GRU": 0.00011304478932877134,
+        "LSTM": 0.0001736913157324584,
+        "MLP": 0.009266912514495698,
+        "EKF": 0.00261280615421568
+      }
+    },
+    {
+      "example": "incorrect_choice",
+      "timestamp": 0.56,
+      "selected": "GRU",
+      "actual_best": "EKF",
+      "combined_errors": {
+        "RNN": 0.0012138209617183694,
+        "GRU": 0.021906299494381807,
+        "LSTM": 0.001052893931004902,
+        "MLP": 0.01853899359151722,
+        "EKF": 0.00034969156379669765
+      }
+    }
+  ]
+}

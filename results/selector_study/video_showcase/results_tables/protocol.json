@@ -1,0 +1,105 @@
+{
+  "source_sha256": "e77738c267a96ce251cd557367d55c34b2d0ef49259a644912dcf300c6fe00e2",
+  "scoring": {
+    "episode": 5,
+    "start": 0.5,
+    "end": 30.0,
+    "samples": 2951
+  },
+  "neural_models": "Saved individual study: train 1\u20133, validation 4; clean checkpoints for clean cases, augmented checkpoints for noisy case.",
+  "ekf": "Existing frozen configs from results/ekf_comparison/frozen_ekf_configs.json; covariance calibrated on 1\u20133, Q/R scales selected on 4. These are not selector-bundle EKF configs.",
+  "noise": "Same Gaussian corrupted stream for all five models, seeds 30005/30006/30007 passed to corrupt; acceleration SD 0.15; gyro absent in B.",
+  "aggregation": "Arithmetic mean of per-trial RMSE and MAE across three noise realizations; clean: one deterministic evaluation. Neural training seed 42.",
+  "limitations": [
+    "Different clean/noise checkpoints: this table is not one fixed model evaluated across all conditions.",
+    "EKF noise calibration used the earlier broader augmentation family; neural noise training used Gaussian noise.",
+    "Known episode-5 benchmark, not a fresh blinded test or real hardware.",
+    "Selector-example curves use the separate episode-1\u20132-trained bundle; do not read their errors as entries in the individual-model table."
+  ],
+  "source_prediction_sha256": {
+    "results/selector_study/individual/A_clean_RNN/test_clean_0.csv": "177bbdec1dd1e9a386d30702638d633fff35185dfb3ec1472e4bee1e9e10270b",
+    "results/selector_study/individual/A_clean_GRU/test_clean_0.csv": "3e855708034bb541fb18e6ae6dd7497eb8995386e64de75ba980d0de26935755",
+    "results/selector_study/individual/A_clean_LSTM/test_clean_0.csv": "a45b925ed2ff160c2e23dbc3b1b001e5860e35c0bf02284fc9f5c6f89badcbaf",
+    "results/selector_study/individual/A_clean_MLP/test_clean_0.csv": "00042b4f4863e17aed944f96dc4711aa41b375b35cc0f718e8300241d0cec4d0",
+    "results/selector_study/individual/B_clean_RNN/test_clean_0.csv": "07cb3a4128a6cfab7fd1fc29cdcc36baedd094788ea993a94af22ccd73b75ddf",
+    "results/selector_study/individual/B_clean_GRU/test_clean_0.csv": "d866d33b612ae3c9f29c1f69e6d2966b6983843673caeed728c367a46c3833d6",
+    "results/selector_study/individual/B_clean_LSTM/test_clean_0.csv": "313ccbd081af58819d1dd95b0421d2e5a4f8e0f6c7594ffec0ad5f61571bff10",
+    "results/selector_study/individual/B_clean_MLP/test_clean_0.csv": "245c9de78f2664548897ae790ca2e3de953affb31c24535d7cd6d864f3e779ef",
+    "results/selector_study/individual/B_augmented_RNN/test_noise_0.csv": "58e9b7c6fc1e2ed527d3e25518daa4b90aaa389d0625e1a650c94b2e38a69af3",
+    "results/selector_study/individual/B_augmented_GRU/test_noise_0.csv": "9fa0bc72e7a78e049c5cd928ce98750ef482d5b553f14778efcef65235be4ca4",
+    "results/selector_study/individual/B_augmented_LSTM/test_noise_0.csv": "ab4733b404eeb4454aa8eb330bb87606e3ba4160a2b8bd4e8881ef69fd11a5db",
+    "results/selector_study/individual/B_augmented_MLP/test_noise_0.csv": "792135edff9587437a8d31eef0f594dc52c4a7ccb35b024c1162a7b5fd0cee0e",
+    "results/selector_study/individual/B_augmented_RNN/test_noise_1.csv": "5e3c739ce18235b26bf477a5e7eab54e2a79f930f674aa29982e07ceb8b7325c",
+    "results/selector_study/individual/B_augmented_GRU/test_noise_1.csv": "e544c54f7adee8a101013b72adc7a5207d198f3ebe22120d8a65b6c03ad3ae42",
+    "results/selector_study/individual/B_augmented_LSTM/test_noise_1.csv": "bcb75b51b320f0399486049f6f76263e260dd70616ee2b3a260a05b763b86853",
+    "results/selector_study/individual/B_augmented_MLP/test_noise_1.csv": "f7dca1a9f1f6fb6bc71c70bc5beda7ac703c5083d34597e7356db5b4ee725c2b",
+    "results/selector_study/individual/B_augmented_RNN/test_noise_2.csv": "b229e861ef33fa8b77253fa0e958af935af1d4d834d1678327f074ad5d2b6a96",
+    "results/selector_study/individual/B_augmented_GRU/test_noise_2.csv": "903f7c31714e5160f2db4b273fdf0d1667f3ddfaa23ba2b2ef47078badcfe5da",
+    "results/selector_study/individual/B_augmented_LSTM/test_noise_2.csv": "d261af9b5a45015a28b0e8da3ff5a4e7ce434f44a819dea145da3fe12cf074d5",
+    "results/selector_study/individual/B_augmented_MLP/test_noise_2.csv": "5a47f82fa024df740d2e96feb4fa0bfc73d5eb5f288bab4aa7d34944dd80b608"
+  },
+  "ekf_configs": {
+    "A_clean": {
+      "subset": "A",
+      "q_diag": [
+        1e-12,
+        1e-10
+      ],
+      "r_diag": [
+        4.145325493381914e-08,
+        4.406084758802769e-06,
+        1e-10
+      ],
+      "q_multiplier": 1.0,
+      "r_multiplier": 1.0,
+      "calibration": "clean",
+      "validation_mse": 1.7212407433517863e-10
+    },
+    "A_augmented": {
+      "subset": "A",
+      "q_diag": [
+        1e-12,
+        1e-10
+      ],
+      "r_diag": [
+        4.599777130176895,
+        3.3225558713636203,
+        0.18258894510661802
+      ],
+      "q_multiplier": 1.0,
+      "r_multiplier": 100.0,
+      "calibration": "augmented",
+      "validation_mse": 1.942548579976954e-08
+    },
+    "B_clean": {
+      "subset": "B",
+      "q_diag": [
+        1e-08,
+        1e-06
+      ],
+      "r_diag": [
+        4.145325493381914e-07,
+        4.4060847588027686e-05
+      ],
+      "q_multiplier": 10000.0,
+      "r_multiplier": 10.0,
+      "calibration": "clean",
+      "validation_mse": 1.5671921498261963e-05
+    },
+    "B_augmented": {
+      "subset": "B",
+      "q_diag": [
+        1e-06,
+        0.0001
+      ],
+      "r_diag": [
+        0.0045997771301768955,
+        0.00332255587136362
+      ],
+      "q_multiplier": 1000000.0,
+      "r_multiplier": 0.1,
+      "calibration": "augmented",
+      "validation_mse": 9.096463774882529e-05
+    }
+  }
+}

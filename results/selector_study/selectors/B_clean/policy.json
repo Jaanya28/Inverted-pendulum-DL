@@ -1,0 +1,55 @@
+{
+  "margin": 0.15,
+  "hold": 1,
+  "validation_objective": 0.0031548083773901394,
+  "best_fixed": "EKF",
+  "search": [
+    {
+      "margin": 0.0,
+      "hold": 1,
+      "validation_objective": 0.0033350320861138443
+    },
+    {
+      "margin": 0.0,
+      "hold": 10,
+      "validation_objective": 0.0033350320861138443
+    },
+    {
+      "margin": 0.0,
+      "hold": 25,
+      "validation_objective": 0.003315805332088246
+    },
+    {
+      "margin": 0.05,
+      "hold": 1,
+      "validation_objective": 0.003301827947562587
+    },
+    {
+      "margin": 0.05,
+      "hold": 10,
+      "validation_objective": 0.003301827947562587
+    },
+    {
+      "margin": 0.05,
+      "hold": 25,
+      "validation_objective": 0.0033454168968258795
+    },
+    {
+      "margin": 0.15,
+      "hold": 1,
+      "validation_objective": 0.0031548083773901394
+    },
+    {
+      "margin": 0.15,
+      "hold": 10,
+      "validation_objective": 0.0031548083773901394
+    },
+    {
+      "margin": 0.15,
+      "hold": 25,
+      "validation_objective": 0.0031548083773901394
+    }
+  ],
+  "parameters": 1509,
+  "switch_penalty": 0.001
+}

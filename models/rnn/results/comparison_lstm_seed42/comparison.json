@@ -1,0 +1,24 @@
+{
+  "rnn_run": "models/rnn/results/baseline_seed42",
+  "lstm_run": "models/lstm/results/baseline_seed42",
+  "matched_samples": 14752,
+  "same_training_config": true,
+  "same_software": false,
+  "rnn_software": {
+    "python": "3.13.5",
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1"
+  },
+  "lstm_software": {
+    "python": "3.12.4",
+    "torch": "2.10.0",
+    "numpy": "2.3.5",
+    "pandas": "3.0.2"
+  },
+  "parameter_counts": {
+    "RNN": 4610,
+    "LSTM": 18050
+  },
+  "note": "One seed per model; same data and training settings, different software environments. No test-based tuning."
+}

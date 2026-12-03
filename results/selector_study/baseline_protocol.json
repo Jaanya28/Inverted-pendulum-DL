@@ -1,0 +1,10 @@
+{
+  "rule": "Normalized sensor residuals",
+  "margin": 0.05,
+  "hold": 10,
+  "calibration_episodes": [
+    1,
+    2
+  ],
+  "ground_truth_inputs": false
+}

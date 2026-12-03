@@ -4,7 +4,7 @@ A shared workspace for the team's inverted-pendulum project. This repository is 
 
 ## Estimator experiments
 
-The local implementation now includes GRU training and an EKF comparison:
+The local implementation includes GRU training, an EKF comparison, and dedicated LSTM, MLP and vanilla RNN baselines:
 
 - [GRU experiment results](documentation/gru_results.md)
 - [EKF versus GRU results](documentation/ekf_comparison.md)
@@ -12,6 +12,9 @@ The local implementation now includes GRU training and an EKF comparison:
 - [Reproducing the GRU experiments](documentation/gru_experiments.md)
 - [MLP, LSTM and EKF under sensor perturbations](results/model_comparison/current_baselines/README.md)
 - [Noise-trained MLP and LSTM results](results/model_comparison/noise_training_seed42/README.md)
+- [LSTM baseline](models/lstm/README.md)
+- [RNN baseline and comparison with LSTM](models/rnn/README.md)
+- [Matched EKF, LSTM, RNN and GRU comparison](documentation/four_estimator_comparison.md)
 
 Run `python -m pytest -q` for the pipeline checks and `python compare_ekf_gru.py` to reproduce the EKF comparison against the saved GRU predictions. Results use the existing dataset; corrected-geometry and fresh-simulation validation remain pending. The scaffold guidance below predates these implementations.
 
@@ -24,7 +27,8 @@ Inverted-pendulum-DL/
 ├── analysis/                 # Data processing, metrics, and plotting
 ├── models/                   # Estimators grouped by model family
 │   ├── lstm/                 # LSTM code, documentation, and saved runs
-│   └── mlp/                  # MLP code, documentation, and saved runs
+│   ├── mlp/                  # MLP code, documentation, and saved runs
+│   └── rnn/                  # Vanilla RNN code and matched LSTM comparison
 ├── dataset/
 │   ├── raw/                  # Unmodified simulation/experimental exports
 │   ├── processed/            # Cleaned or transformed datasets

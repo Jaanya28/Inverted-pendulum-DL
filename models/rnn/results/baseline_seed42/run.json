@@ -1,0 +1,119 @@
+{
+  "status": "complete",
+  "model_type": "RNN",
+  "nonlinearity": "tanh",
+  "created_at_utc": "2026-11-30T06:02:15.763261+00:00",
+  "config": {
+    "epochs": 100,
+    "patience": 15,
+    "batch_size": 256,
+    "hidden_size": 64,
+    "num_layers": 1,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "threads": 2
+  },
+  "provenance": {
+    "raw_source_sha256": "e77738c267a96ce251cd557367d55c34b2d0ef49259a644912dcf300c6fe00e2",
+    "prepared_artifact_sha256": {
+      "train.csv": "db1cf15862ae6b6b2a6ddc0ad35dc2e4b4038c2aa86239fccd3e8b2a40f27c91",
+      "train.npz": "534efaafda4ba9e5857443d2074e5c09cb9934dd0c859b346caba55be1e97db2",
+      "validation.csv": "1b1eae45b87da04db37ff64a6a5827bedd58213e6ae9558ffc2bf3c68009b427",
+      "validation.npz": "d1c49702920edad1a2430ee81005c77ad41067b9b88da3b3a7b1275352a4a262",
+      "test.csv": "3972359e843506c27b1d220a8de66f2a927eec4e84ad71a83fd9812e9ba4547c",
+      "test.npz": "bc2bde552dad913fb8a65297b19b7e518ef29dd152cd90904decd92bf2452dae",
+      "normalization_parameters.json": "58c13ffe8d50ff521e08af152fc2044b4f76e1920048ef1a1ae522e1baf53170"
+    },
+    "training_script_sha256": "3aad8bd5ed6c177bd2f4002e26fbbaeddd9d29fe2a822b7dad9029e0d0257059",
+    "model_script_sha256": "d4cea9ed814f2becb5f5292a68f9ac378fd9a395b333c81167cd54c4f138daa9",
+    "git_commit": "3da08451a4434736a175bbb3070b346ada7377f3"
+  },
+  "software": {
+    "python": "3.13.5",
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1"
+  },
+  "device": "cpu",
+  "split_episodes": {
+    "train": [
+      1,
+      2,
+      3
+    ],
+    "validation": [
+      4
+    ],
+    "test": [
+      5
+    ]
+  },
+  "loss": "MSE divided by training target population variances, equal weight per state",
+  "optimizer": {
+    "name": "Adam",
+    "weight_decay": 1e-05,
+    "gradient_clip_norm": 1.0
+  },
+  "window_length": 50,
+  "feature_names": [
+    "acc_x",
+    "acc_y",
+    "gyro_z",
+    "interval_torque"
+  ],
+  "target_names": [
+    "true_theta",
+    "true_omega"
+  ],
+  "best_epoch": 57,
+  "epochs_completed": 72,
+  "early_stopped": true,
+  "metrics": [
+    {
+      "model": "RNN",
+      "split": "train",
+      "samples": 8851,
+      "theta_rmse_rad": 0.0011891566576027396,
+      "omega_rmse_rad_s": 0.001332140747633177,
+      "theta_mae_rad": 0.0009577223665161525,
+      "omega_mae_rad_s": 0.0010972845144007215
+    },
+    {
+      "model": "RNN",
+      "split": "validation",
+      "samples": 2950,
+      "theta_rmse_rad": 0.0011322704052178483,
+      "omega_rmse_rad_s": 0.0013344702307920703,
+      "theta_mae_rad": 0.0009422546509509731,
+      "omega_mae_rad_s": 0.001118274419471322
+    },
+    {
+      "model": "RNN",
+      "split": "test",
+      "samples": 2951,
+      "theta_rmse_rad": 0.0011552347924090461,
+      "omega_rmse_rad_s": 0.001306770044180678,
+      "theta_mae_rad": 0.0009454171507939311,
+      "omega_mae_rad_s": 0.0010804140371244635
+    }
+  ],
+  "sample_counts": {
+    "train": 8851,
+    "validation": 2950,
+    "test": 2951
+  },
+  "trainable_parameters": 4610,
+  "cpu_single_window_forward_ms": 0.108839375898242,
+  "timing_repeats": 200,
+  "timing_scope": "Forward pass on one already normalized window, after 10 warm-ups",
+  "test_direct_gyro_omega_rmse_rad_s": 0.0,
+  "elapsed_seconds": 25.94411320798099,
+  "output_sha256": {
+    "model.pt": "c9b631814e5d23bf55bcbdd0b678586c9e326b00528ba92476f1bc3f41c591e6",
+    "history.csv": "c7ae0cf1fe8eafc523fd29fe909662fc9da9870021b8913e4f2e42bedd910212",
+    "metrics.csv": "5aadcb9456d66bd7827ae308e5f1264767626c1e0a6ba6d61fa8a5d75c71ec2c",
+    "predictions.csv": "2368dca191b171292466645fa84119a977ca7fdcc2ed16fce5a2b6027cb2b9b8",
+    "learning_curve.png": "7044d4fd69728e4365cf91474e26ed393d4ece61055876aa09be203e83a2822c",
+    "test_predictions.png": "690a6595a70a47f48a043f1c576725eae75afa5fc23bb52d81ef0b928a5e2544"
+  }
+}

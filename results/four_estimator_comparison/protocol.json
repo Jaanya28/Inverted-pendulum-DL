@@ -1,0 +1,25 @@
+{
+  "episode": 5,
+  "start": 2.05,
+  "end": 30.0,
+  "samples": 2796,
+  "inputs": "acc_x, acc_y, gyro_z, previous torque; GRU also has a validity mask",
+  "notes": [
+    "Frozen saved models; no retraining or test-based selection.",
+    "GRU: mean of five per-seed metrics, not an ensemble. LSTM/RNN: one seed each.",
+    "Different training budgets, widths and software; this ranks saved implementations.",
+    "EKF uses simulator physics and full episode history; neural models use 50-sample windows.",
+    "All scores use original EKF CSV reference values, avoiding float32 target reconstruction differences.",
+    "Clean gyro exactly measures angular velocity. No four-way noise/no-gyro comparison is available."
+  ],
+  "sources": {
+    "results/ekf_comparison/predictions/A_clean_clean_1/ekf_results.csv": "5eb7bde7b94c14c4f995f61d2e1daa78c2fcaf6518201f61a9b69dec64672bbe",
+    "models/lstm/results/baseline_seed42/predictions.csv": "1ddc6e8e21baa6e8aa1e13cc199d04535867a2ed7af319788b06293b83b4e006",
+    "models/rnn/results/baseline_seed42/predictions.csv": "2368dca191b171292466645fa84119a977ca7fdcc2ed16fce5a2b6027cb2b9b8",
+    "results/gru/runs/final_A_clean_s0/test/clean_1/gru_results.csv": "5a2c1ee642b9df8f72de2031f5145651fdb6b564b7aefd89f5118dcbc4c77c77",
+    "results/gru/runs/final_A_clean_s1/test/clean_1/gru_results.csv": "1d39be914cfec380097db206f88a0adced4c1f47a9060569e1925744f9af9a31",
+    "results/gru/runs/final_A_clean_s2/test/clean_1/gru_results.csv": "292fcce54ad0721343bb6dfb07b3e64968ce136846c5d79693fdaa00d9f4dcac",
+    "results/gru/runs/final_A_clean_s3/test/clean_1/gru_results.csv": "eef591714b4eaba059300ff3b2755d0c94bc62522d96a9ff58b8444fb6faae53",
+    "results/gru/runs/final_A_clean_s4/test/clean_1/gru_results.csv": "1afd58bab8f3692f1c1f6a87336d5e73b1528583cb24d6c2343ce7f7e6ada6ff"
+  }
+}

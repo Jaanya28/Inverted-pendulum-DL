@@ -1,0 +1,26 @@
+{
+  "palette": {
+    "background": "#F5F0E8",
+    "primary_blue": "#456B8C",
+    "pale_blue": "#E4EBF1",
+    "text_slate": "#26384A",
+    "card_off_white": "#FFFCF7"
+  },
+  "style": "Minimalist, rounded cards, restrained lines, generous spacing, sans-serif typography",
+  "user_preference": "Use this beige and muted blue theme for subsequent project visuals.",
+  "model_colors": {
+    "ground_truth": "#26384A",
+    "RNN": "#896A9E",
+    "GRU": "#2D6791",
+    "LSTM": "#C16B4A",
+    "MLP": "#A08332",
+    "EKF": "#4F806E"
+  },
+  "model_color_names": {
+    "RNN": "muted lavender",
+    "GRU": "muted blue",
+    "LSTM": "terracotta",
+    "MLP": "ochre",
+    "EKF": "sage green"
+  }
+}
